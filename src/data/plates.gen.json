@@ -2385,7 +2385,7 @@
   "region": "CO",
   "kind": "vintage",
   "name": "1965 green",
-  "mask": "b",
+  "mask": "t",
   "w": 720,
   "h": 360,
   "credit": {
@@ -2549,7 +2549,7 @@
   "region": "IN",
   "kind": "standard",
   "name": "Wander (1986–1990)",
-  "mask": "t",
+  "mask": "tb",
   "w": 720,
   "h": 361,
   "credit": {
@@ -3918,22 +3918,6 @@
   }
  },
  {
-  "id": "sd-rushmore-script-1990s",
-  "country": "us",
-  "region": "SD",
-  "kind": "standard",
-  "name": "Rushmore script (1990s)",
-  "mask": "t",
-  "w": 720,
-  "h": 369,
-  "credit": {
-   "artist": "Jaycarlcooper",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:South_Dakota_1996_license_plate_-_1H_0485.jpg"
-  }
- },
- {
   "id": "sd-blue-on-white-1980s",
   "country": "us",
   "region": "SD",
@@ -4153,7 +4137,7 @@
   "region": "OK",
   "kind": "tribal",
   "name": "Cherokee Nation",
-  "mask": "t",
+  "mask": "tb",
   "w": 720,
   "h": 386,
   "est": 60000,
@@ -4179,23 +4163,6 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "source": "https://commons.wikimedia.org/wiki/File:License_plate_Oklahoma_Cheyenne-Arapaho_CA4_074.jpeg"
-  }
- },
- {
-  "id": "ok-home-of-miss-america",
-  "country": "us",
-  "region": "OK",
-  "kind": "specialty",
-  "name": "Home of Miss America",
-  "mask": "t",
-  "w": 720,
-  "h": 350,
-  "est": 500,
-  "credit": {
-   "artist": "John from USA",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Oklahoma_Miss_America_license_plate.jpg"
   }
  },
  {
@@ -4310,22 +4277,6 @@
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Connecticut_Fire_2585.png"
-  }
- },
- {
-  "id": "ct-1959-blue",
-  "country": "us",
-  "region": "CT",
-  "kind": "vintage",
-  "name": "1959 blue",
-  "mask": "b",
-  "w": 720,
-  "h": 362,
-  "credit": {
-   "artist": "Stcttolson",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:1959_Connecticut_Vehicle_License_Plate.jpg"
   }
  },
  {
@@ -4711,22 +4662,6 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "source": "https://commons.wikimedia.org/wiki/File:1963_West_Virginia_license_plate.jpg"
-  }
- },
- {
-  "id": "wv-1909",
-  "country": "us",
-  "region": "WV",
-  "kind": "vintage",
-  "name": "1909",
-  "mask": "t",
-  "w": 720,
-  "h": 348,
-  "credit": {
-   "artist": "Absecon 49",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:1909_West_Virginia_license_plate.jpg"
   }
  },
  {

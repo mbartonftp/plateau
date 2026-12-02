@@ -448,8 +448,10 @@ button {
   font-weight: 600;
 }
 .emoji-row {
-  font-size: 26px;
-  letter-spacing: 2px;
+  /* Ten squares must fit the narrowest phones. */
+  font-size: clamp(16px, 6.4vw, 26px);
+  letter-spacing: 1px;
+  white-space: nowrap;
   margin: 12px 0;
 }
 .recap {

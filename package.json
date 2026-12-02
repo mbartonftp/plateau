@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "data:plates": "tsx scripts/fetch-plates.ts",
+    "data:remask": "tsx scripts/remask.ts",
     "data:contact-sheet": "tsx scripts/contact-sheet.ts"
   },
   "devDependencies": {

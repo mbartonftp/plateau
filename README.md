@@ -65,8 +65,12 @@ licence.
 - The **Fetch plates** GitHub Action runs that script whenever the curated list
   changes and commits the results (Commons isn't reachable from every network,
   so it runs in Actions). Run it by hand with "force" to redo every image.
+- `npm run data:remask` re-tapes every question image from the answer images
+  already on disk (no download), after changing masks or the band sizes in
+  `src/plate-types.ts`. It also drops plates that were removed from the list.
 - `npm run data:contact-sheet` makes contact sheets of the masked images so you
-  can check no state name peeks out.
+  can check no state name peeks out. Every plate was checked this way; plates
+  whose state name sits mid-plate (where tape can't hide it) were left out.
 
 To add a plate: add a row to `data/curated/us.json`, push, and let the Action
 fetch it. To drop one, delete its row (and its two images).

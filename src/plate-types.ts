@@ -5,8 +5,8 @@ export type MaskSpec = "t" | "b" | "tb";
 
 /** Fractions of the image height. Shared by the image script and the docs. */
 export const MASK_BANDS = {
-  t: { y: 0, h: 0.26 },
-  b: { y: 0.76, h: 0.24 }
+  t: { y: 0, h: 0.31 },
+  b: { y: 0.71, h: 0.29 }
 } as const;
 
 /** One plate as written to src/data/plates.gen.json by scripts/fetch-plates.ts. */

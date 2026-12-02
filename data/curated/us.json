@@ -160,7 +160,7 @@
     ["CO", "Colorado's Sesquicentennial Over 13 License Plate Winner.png", "specialty", "Sesquicentennial (2026)", "t", {"est": 50000}],
     ["CO", "1994 Colorado license plate H1G5313 denim designer.jpg", "specialty", "Designer (denim)", "t", {"est": 2000}],
     ["CO", "Colorado license plate 1976 graphic.png", "vintage", "1976 Centennial", "b"],
-    ["CO", "Colorado license plate 1965 graphic.png", "vintage", "1965 green", "b"],
+    ["CO", "Colorado license plate 1965 graphic.png", "vintage", "1965 green", "t"],
 
     ["MD", "Maryland license plate, 2016-series (7DC0657).png", "standard", "Flag stripe (2016–present)", "t", {"share": 0.45}],
     ["MD", "2005 Maryland Sample License Plate.jpg", "standard", "Shield (2005–2016)", "tb", {"share": 0.2}],
@@ -172,7 +172,7 @@
 
     ["IN", "Indiana In God We Trust plate.jpg", "standard", "In God We Trust (optional)", "t", {"share": 0.35}],
     ["IN", "Indiana license plate.jpg", "standard", "Green-blue (2008–2012)", "t"],
-    ["IN", "Indiana 1986 license plate.jpg", "standard", "Wander (1986–1990)", "t"],
+    ["IN", "Indiana 1986 license plate.jpg", "standard", "Wander (1986–1990)", "tb"],
     ["IN", "In79platelg.jpg", "standard", "Checkered flag (1979–1982)", "t"],
     ["IN", "Indiana Bicentennial Licence Plate.jpg", "specialty", "Bicentennial", "t", {"est": 20000}],
     ["IN", "Indiana Boy Scouts Sample License Plate from 2000.png", "specialty", "Boy Scouts", "t", {"est": 500}],
@@ -267,7 +267,6 @@
     ["NE", "Nebraska 1975 license plate sticker on 1972 license plate.jpg", "vintage", "1972 Cornhusker State", "b"],
 
     ["SD", "South Dakota 2018 License Plate.jpg", "standard", "Mount Rushmore (2010s–present)", "t", {"share": 0.65}],
-    ["SD", "South Dakota 1996 license plate - 1H 0485.jpg", "standard", "Rushmore script (1990s)", "t"],
     ["SD", "1986 SD.jpg", "standard", "Blue on white (1980s)", "b"],
     ["SD", "SD Dignity.jpg", "specialty", "Dignity statue", "t", {"est": 3000}],
     ["SD", "SD tribal.jpg", "tribal", "Cheyenne River Sioux", "t", {"est": 2000}],
@@ -283,9 +282,8 @@
 
     ["OK", "PND742.png", "standard", "Scissortail flycatcher (2017–present)", "tb", {"share": 0.6}],
     ["OK", "1989 Oklahoma license plate RRS-447.jpg", "standard", "Blue on white (1989–1994)", "b"],
-    ["OK", "License plate Oklahoma Cherokee Nation 772 3C4.jpeg", "tribal", "Cherokee Nation", "t", {"est": 60000}],
+    ["OK", "License plate Oklahoma Cherokee Nation 772 3C4.jpeg", "tribal", "Cherokee Nation", "tb", {"est": 60000}],
     ["OK", "License plate Oklahoma Cheyenne-Arapaho CA4 074.jpeg", "tribal", "Cheyenne and Arapaho Tribes", "tb", {"est": 5000}],
-    ["OK", "Oklahoma Miss America license plate.jpg", "specialty", "Home of Miss America", "t", {"est": 500}],
     ["OK", "OK Aviation Plate.png", "specialty", "Aviation", "t", {"est": 5000}],
     ["OK", "1969 OK license plate.jpg", "vintage", "1969 \"Is OK\"", "t"],
     ["OK", "1959 Oklahoma license plate.jpg", "vintage", "1959 Visit", "t"],
@@ -294,7 +292,6 @@
     ["CT", "Connecticut 1987 Base License Plate.jpg", "standard", "Blue (1987–2000)", "t"],
     ["CT", "Connecticut license plate, 1976–1980 series with January 1978 sticker.png", "standard", "Blue (1976–1987)", "b"],
     ["CT", "Connecticut Fire 2585.png", "special", "Fire Apparatus", "t", {"est": 2000}],
-    ["CT", "1959 Connecticut Vehicle License Plate.jpg", "vintage", "1959 blue", "b"],
     ["CT", "1927 Connecticut license plate.jpg", "vintage", "1927", "b"],
 
     ["NV", "2017 Nevada license plate.jpg", "standard", "Silver State mountains (2001–present)", "t", {"share": 0.55}],
@@ -323,7 +320,6 @@
     ["WV", "West Virginia license plate, 1982-1994.png", "standard", "Wild, Wonderful gold (1982–1994)", "tb"],
     ["WV", "1967 West Virginia license plate.jpg", "vintage", "1967 Mountain State", "b"],
     ["WV", "1963 West Virginia license plate.jpg", "vintage", "1963 Centennial", "b"],
-    ["WV", "1909 West Virginia license plate.jpg", "vintage", "1909", "t"],
 
     ["ID", "Idaho Fleet License Plate.png", "commercial", "Fleet (scenic base)", "t", {"est": 20000}],
     ["ID", "1992 Idaho License Plate.jpg", "standard", "Famous Potatoes mountains (1980s–1991)", "t"],
