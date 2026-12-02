@@ -1,1 +1,6046 @@
-[]
+[
+ {
+  "id": "ny-empire-gold-2010-2020",
+  "country": "us",
+  "region": "NY",
+  "kind": "standard",
+  "name": "Empire Gold (2010–2020)",
+  "mask": "tb",
+  "w": 720,
+  "h": 363,
+  "share": 0.45,
+  "credit": {
+   "artist": "Rouge Furby",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NY-2010-License-Plate.jpg"
+  }
+ },
+ {
+  "id": "ny-statue-of-liberty-1986-2000",
+  "country": "us",
+  "region": "NY",
+  "kind": "standard",
+  "name": "Statue of Liberty (1986–2000)",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "share": 0.001,
+  "credit": {
+   "artist": "Lieutenant Ramathorn",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:New_York_1986_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "ny-volunteer-firefighter",
+  "country": "us",
+  "region": "NY",
+  "kind": "specialty",
+  "name": "Volunteer Firefighter",
+  "mask": "t",
+  "w": 720,
+  "h": 366,
+  "est": 20000,
+  "credit": {
+   "artist": "AnonymousEditor95",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:New_York_Volunteer_Firefighter_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "ny-masonic-member",
+  "country": "us",
+  "region": "NY",
+  "kind": "specialty",
+  "name": "Masonic Member",
+  "mask": "t",
+  "w": 720,
+  "h": 359,
+  "est": 3000,
+  "credit": {
+   "artist": "Mr.choppers",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:459ESM_NYS_masonic_license_plate.png"
+  }
+ },
+ {
+  "id": "ny-civil-air-patrol",
+  "country": "us",
+  "region": "NY",
+  "kind": "specialty",
+  "name": "Civil Air Patrol",
+  "mask": "t",
+  "w": 720,
+  "h": 378,
+  "est": 300,
+  "credit": {
+   "artist": "Mr.choppers",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:402CAP_NYS_plate.png"
+  }
+ },
+ {
+  "id": "ny-purple-heart",
+  "country": "us",
+  "region": "NY",
+  "kind": "specialty",
+  "name": "Purple Heart",
+  "mask": "t",
+  "w": 720,
+  "h": 338,
+  "est": 5000,
+  "credit": {
+   "artist": "Mr.choppers",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:New_York_license_plate_2178_Purple_Heart.jpg"
+  }
+ },
+ {
+  "id": "ny-tow-truck",
+  "country": "us",
+  "region": "NY",
+  "kind": "commercial",
+  "name": "Tow Truck",
+  "mask": "t",
+  "w": 720,
+  "h": 357,
+  "est": 5000,
+  "credit": {
+   "artist": "Afevis",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ny_tow_truck_plate_2.png"
+  }
+ },
+ {
+  "id": "ny-blue-on-gold-1973-1986",
+  "country": "us",
+  "region": "NY",
+  "kind": "standard",
+  "name": "Blue on gold (1973–1986)",
+  "mask": "b",
+  "w": 720,
+  "h": 359,
+  "credit": {
+   "artist": "State of New York",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:New_York_license_plate_1982.jpg"
+  }
+ },
+ {
+  "id": "ny-1964-world-s-fair",
+  "country": "us",
+  "region": "NY",
+  "kind": "vintage",
+  "name": "1964 World's Fair",
+  "mask": "b",
+  "w": 720,
+  "h": 371,
+  "credit": {
+   "artist": "Jerry \"Woody\" from Edmonton, Canada",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NEW_YORK_1964_LICENSE_PLATE,_with_NY_WORLD%27S_FAIR_slogan_-_Flickr_-_woody1778a.jpg"
+  }
+ },
+ {
+  "id": "ny-1955-empire-state",
+  "country": "us",
+  "region": "NY",
+  "kind": "vintage",
+  "name": "1955 Empire State",
+  "mask": "t",
+  "w": 720,
+  "h": 352,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1955_New_York_license_plate.jpg"
+  }
+ },
+ {
+  "id": "fl-new-standard-2026-present",
+  "country": "us",
+  "region": "FL",
+  "kind": "standard",
+  "name": "New standard (2026–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 357,
+  "share": 0.05,
+  "credit": {
+   "artist": "Spixelic",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Florida_License_Plate_2026-present.jpg"
+  }
+ },
+ {
+  "id": "fl-orange-blossom-2003-2025",
+  "country": "us",
+  "region": "FL",
+  "kind": "standard",
+  "name": "Orange blossom (2003–2025)",
+  "mask": "t",
+  "w": 720,
+  "h": 358,
+  "share": 0.6,
+  "credit": {
+   "artist": "Dickelbers",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2018_Florida_license_plate_IYT_E32.jpg"
+  }
+ },
+ {
+  "id": "fl-in-god-we-trust",
+  "country": "us",
+  "region": "FL",
+  "kind": "specialty",
+  "name": "In God We Trust",
+  "mask": "t",
+  "w": 720,
+  "h": 334,
+  "est": 120000,
+  "credit": {
+   "artist": "Brettmans",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:FL_In_God_Wee_Trust_2023.jpg"
+  }
+ },
+ {
+  "id": "fl-horse-country",
+  "country": "us",
+  "region": "FL",
+  "kind": "specialty",
+  "name": "Horse Country",
+  "mask": "t",
+  "w": 720,
+  "h": 356,
+  "est": 6000,
+  "credit": {
+   "artist": "Dickelbers",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Florida_2018_Horse_Country_license_plate.jpg"
+  }
+ },
+ {
+  "id": "fl-miami-dolphins",
+  "country": "us",
+  "region": "FL",
+  "kind": "specialty",
+  "name": "Miami Dolphins",
+  "mask": "t",
+  "w": 720,
+  "h": 377,
+  "est": 15000,
+  "credit": {
+   "artist": "Dickelbers",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Florida_2018_Miami_Dolphins_license_plate.jpg"
+  }
+ },
+ {
+  "id": "fl-nova-southeastern-university",
+  "country": "us",
+  "region": "FL",
+  "kind": "specialty",
+  "name": "Nova Southeastern University",
+  "mask": "t",
+  "w": 720,
+  "h": 368,
+  "est": 1000,
+  "credit": {
+   "artist": "Dickelbers",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Florida_2018_Nova_Southeastern_University_license_plate.jpg"
+  }
+ },
+ {
+  "id": "fl-protect-wild-dolphins",
+  "country": "us",
+  "region": "FL",
+  "kind": "specialty",
+  "name": "Protect Wild Dolphins",
+  "mask": "tb",
+  "w": 720,
+  "h": 364,
+  "est": 15000,
+  "credit": {
+   "artist": "Dickelbers",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Florida_2019_Protect_Wild_Dolphins_license_plate.jpg"
+  }
+ },
+ {
+  "id": "fl-barry-university",
+  "country": "us",
+  "region": "FL",
+  "kind": "specialty",
+  "name": "Barry University",
+  "mask": "t",
+  "w": 720,
+  "h": 348,
+  "est": 300,
+  "credit": {
+   "artist": "Florida Highway Safety and Motor Vehicles",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Barry_University_-_Florida_sample_license_plate.png"
+  }
+ },
+ {
+  "id": "fl-embry-riddle-aeronautical-university",
+  "country": "us",
+  "region": "FL",
+  "kind": "specialty",
+  "name": "Embry-Riddle Aeronautical University",
+  "mask": "t",
+  "w": 720,
+  "h": 347,
+  "est": 1500,
+  "credit": {
+   "artist": "Florida Highway Safety and Motor Vehicles",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Embry-Riddle_Aeronautical_University_-_Florida_sample_license_plate.png"
+  }
+ },
+ {
+  "id": "fl-state-of-the-arts",
+  "country": "us",
+  "region": "FL",
+  "kind": "specialty",
+  "name": "State of the Arts",
+  "mask": "t",
+  "w": 720,
+  "h": 370,
+  "est": 6000,
+  "credit": {
+   "artist": "Jettacar",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Florida_%22State_of_the_Arts%22_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "fl-marine-corps",
+  "country": "us",
+  "region": "FL",
+  "kind": "specialty",
+  "name": "Marine Corps",
+  "mask": "t",
+  "w": 720,
+  "h": 358,
+  "est": 15000,
+  "credit": {
+   "artist": "Dickelbers",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Florida_2018_Marince_Corps_license_plate_-_UNS9P.jpg"
+  }
+ },
+ {
+  "id": "fl-antique",
+  "country": "us",
+  "region": "FL",
+  "kind": "special",
+  "name": "Antique",
+  "mask": "t",
+  "w": 720,
+  "h": 366,
+  "est": 20000,
+  "credit": {
+   "artist": "https://cdn1.bigcommerce.com/n-yp39j5/4s8d0/products/18420/images/38754/IA4497__08055.1547322817.1280.1280.jpg",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Florida_Antique_car_license_plate.jpg"
+  }
+ },
+ {
+  "id": "fl-florida-gators",
+  "country": "us",
+  "region": "FL",
+  "kind": "specialty",
+  "name": "Florida Gators",
+  "mask": "t",
+  "w": 720,
+  "h": 355,
+  "est": 30000,
+  "credit": {
+   "artist": "Jamesashmore",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Florida_Gators_Plate_New.jpg"
+  }
+ },
+ {
+  "id": "fl-florida-state-university",
+  "country": "us",
+  "region": "FL",
+  "kind": "specialty",
+  "name": "Florida State University",
+  "mask": "t",
+  "w": 720,
+  "h": 368,
+  "est": 25000,
+  "credit": {
+   "artist": "Florida Highway Safety and Motor Vehicles",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Florida_State_University_-_Florida_sample_license_plate.png"
+  }
+ },
+ {
+  "id": "fl-conserve-wildlife",
+  "country": "us",
+  "region": "FL",
+  "kind": "specialty",
+  "name": "Conserve Wildlife",
+  "mask": "t",
+  "w": 720,
+  "h": 367,
+  "est": 40000,
+  "credit": {
+   "artist": "Yamki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Florida_Wildlife_Conservation_license_plate.png"
+  }
+ },
+ {
+  "id": "fl-go-fishing",
+  "country": "us",
+  "region": "FL",
+  "kind": "specialty",
+  "name": "Go Fishing",
+  "mask": "t",
+  "w": 720,
+  "h": 358,
+  "est": 10000,
+  "credit": {
+   "artist": "Jamesashmore",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:FloridaGoFishingPlate.jpg"
+  }
+ },
+ {
+  "id": "fl-endless-summer-surfing",
+  "country": "us",
+  "region": "FL",
+  "kind": "specialty",
+  "name": "Endless Summer (surfing)",
+  "mask": "t",
+  "w": 720,
+  "h": 377,
+  "est": 20000,
+  "credit": {
+   "artist": "Jamesashmore",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:FloridaEndlessSummerPlate.jpg"
+  }
+ },
+ {
+  "id": "fl-us-paratrooper",
+  "country": "us",
+  "region": "FL",
+  "kind": "specialty",
+  "name": "US Paratrooper",
+  "mask": "t",
+  "w": 720,
+  "h": 346,
+  "est": 500,
+  "credit": {
+   "artist": "Jamesashmore",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:FloridaParatrooperPlate.jpg"
+  }
+ },
+ {
+  "id": "fl-horseless-carriage",
+  "country": "us",
+  "region": "FL",
+  "kind": "special",
+  "name": "Horseless Carriage",
+  "mask": "t",
+  "w": 720,
+  "h": 370,
+  "est": 2000,
+  "credit": {
+   "artist": "http://www.plateshack.com/y2k/Florida2/fl-horselesscarriage.jpg",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Florida_Horseless_Carrage_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ca-red-script-dmv-ca-gov-era",
+  "country": "us",
+  "region": "CA",
+  "kind": "standard",
+  "name": "Red script (dmv.ca.gov era)",
+  "mask": "tb",
+  "w": 720,
+  "h": 361,
+  "share": 0.7,
+  "credit": {
+   "artist": "Anthony2106",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Californian_2024_license_plate.svg"
+  }
+ },
+ {
+  "id": "ca-legacy-black-plate",
+  "country": "us",
+  "region": "CA",
+  "kind": "specialty",
+  "name": "Legacy black plate",
+  "mask": "t",
+  "w": 720,
+  "h": 384,
+  "est": 250000,
+  "credit": {
+   "artist": "Jeff d kirby",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:California_2016_legacy_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ca-yosemite",
+  "country": "us",
+  "region": "CA",
+  "kind": "specialty",
+  "name": "Yosemite",
+  "mask": "t",
+  "w": 720,
+  "h": 356,
+  "est": 30000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:California_2022_Yosemite_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ca-sesquicentennial",
+  "country": "us",
+  "region": "CA",
+  "kind": "specialty",
+  "name": "Sesquicentennial",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "est": 30000,
+  "credit": {
+   "artist": "Mazdapickup89",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:3F24323.png"
+  }
+ },
+ {
+  "id": "ca-amateur-radio",
+  "country": "us",
+  "region": "CA",
+  "kind": "specialty",
+  "name": "Amateur Radio",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "est": 10000,
+  "credit": {
+   "artist": "Jeff d kirby",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:California_2016_amateur_radio_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ca-museums-snoopy",
+  "country": "us",
+  "region": "CA",
+  "kind": "specialty",
+  "name": "Museums (Snoopy)",
+  "mask": "t",
+  "w": 720,
+  "h": 365,
+  "est": 50000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:California_2017_Museums_Are_For_Everyone_license_plate_Snoopy.jpg"
+  }
+ },
+ {
+  "id": "ca-gold-star-family",
+  "country": "us",
+  "region": "CA",
+  "kind": "specialty",
+  "name": "Gold Star Family",
+  "mask": "t",
+  "w": 720,
+  "h": 357,
+  "est": 1000,
+  "credit": {
+   "artist": "Jeff d kirby",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:California_2017_Gold_Star_Family_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ca-honorary-consul-corps",
+  "country": "us",
+  "region": "CA",
+  "kind": "official",
+  "name": "Honorary Consul Corps",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "est": 50,
+  "credit": {
+   "artist": "Plate Shack",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:2021_Hon_Consul_Corps_California_Plate.jpg"
+  }
+ },
+ {
+  "id": "ca-red-script-plain-1993-2000s",
+  "country": "us",
+  "region": "CA",
+  "kind": "standard",
+  "name": "Red script, plain (1993–2000s)",
+  "mask": "t",
+  "w": 720,
+  "h": 366,
+  "share": 0.12,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:California_license_plate_5_series.jpg"
+  }
+ },
+ {
+  "id": "ca-breast-cancer-awareness-pink",
+  "country": "us",
+  "region": "CA",
+  "kind": "specialty",
+  "name": "Breast Cancer Awareness (pink)",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "est": 20000,
+  "credit": {
+   "artist": "Unknown authorUnknown author",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:California_Pink_Plate.webp"
+  }
+ },
+ {
+  "id": "ca-whale-tail-coastal",
+  "country": "us",
+  "region": "CA",
+  "kind": "specialty",
+  "name": "Whale Tail (coastal)",
+  "mask": "t",
+  "w": 720,
+  "h": 356,
+  "est": 150000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:California_Whale_Tail_1VD-series_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ca-lake-tahoe",
+  "country": "us",
+  "region": "CA",
+  "kind": "specialty",
+  "name": "Lake Tahoe",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "est": 30000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:California_Lake_Tahoe_truck_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ca-san-francisco-49ers",
+  "country": "us",
+  "region": "CA",
+  "kind": "specialty",
+  "name": "San Francisco 49ers",
+  "mask": "t",
+  "w": 720,
+  "h": 368,
+  "est": 3000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:California_SF_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "ca-1939-world-s-fair",
+  "country": "us",
+  "region": "CA",
+  "kind": "vintage",
+  "name": "1939 World's Fair",
+  "mask": "t",
+  "w": 720,
+  "h": 322,
+  "credit": {
+   "artist": "Leeuwekoning (talk) (Uploads)",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:California39licenseplate.jpg"
+  }
+ },
+ {
+  "id": "tx-black-on-white-2016-present",
+  "country": "us",
+  "region": "TX",
+  "kind": "standard",
+  "name": "Black on white (2016–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "share": 0.7,
+  "credit": {
+   "artist": "Zcarstvnz",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Texas_Passenger_Car_License_Plate_2020.png"
+  }
+ },
+ {
+  "id": "tx-lone-star-silver-2012-2016",
+  "country": "us",
+  "region": "TX",
+  "kind": "standard",
+  "name": "Lone Star silver (2012–2016)",
+  "mask": "t",
+  "w": 720,
+  "h": 391,
+  "share": 0.12,
+  "credit": {
+   "artist": "This image:BuickCenturyDriver (talk) (Uploads)",
+   "license": "GFDL",
+   "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+   "source": "https://commons.wikimedia.org/wiki/File:2012_Texas_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "tx-lone-star-2009-2012",
+  "country": "us",
+  "region": "TX",
+  "kind": "standard",
+  "name": "Lone Star (2009–2012)",
+  "mask": "t",
+  "w": 720,
+  "h": 371,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Texas_2009-12_license_plate.jpg"
+  }
+ },
+ {
+  "id": "tx-flag-and-skyline-1990s",
+  "country": "us",
+  "region": "TX",
+  "kind": "standard",
+  "name": "Flag and skyline (1990s)",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "credit": {
+   "artist": "Thegunkid",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Texas_1998-1999_License_Plate.png"
+  }
+ },
+ {
+  "id": "tx-don-t-tread-on-me",
+  "country": "us",
+  "region": "TX",
+  "kind": "specialty",
+  "name": "Don't Tread on Me",
+  "mask": "t",
+  "w": 720,
+  "h": 358,
+  "est": 60000,
+  "credit": {
+   "artist": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:DontTreadTexPlate.png"
+  }
+ },
+ {
+  "id": "tx-share-the-road",
+  "country": "us",
+  "region": "TX",
+  "kind": "specialty",
+  "name": "Share the Road",
+  "mask": "t",
+  "w": 720,
+  "h": 377,
+  "est": 2000,
+  "credit": {
+   "artist": "AnonymousEditor95",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:TX_Share_The_Road_Y%27all_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "tx-scouting",
+  "country": "us",
+  "region": "TX",
+  "kind": "specialty",
+  "name": "Scouting",
+  "mask": "t",
+  "w": 720,
+  "h": 373,
+  "est": 3000,
+  "credit": {
+   "artist": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Texas_%E2%80%9CScouting_Teaches_Values%E2%80%9D_license_Plate.webp"
+  }
+ },
+ {
+  "id": "tx-kansas-jayhawks",
+  "country": "us",
+  "region": "TX",
+  "kind": "specialty",
+  "name": "Kansas Jayhawks",
+  "mask": "t",
+  "w": 720,
+  "h": 356,
+  "est": 300,
+  "credit": {
+   "artist": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:KansasJayhawksTexPlate.png"
+  }
+ },
+ {
+  "id": "tx-oil-and-gas",
+  "country": "us",
+  "region": "TX",
+  "kind": "specialty",
+  "name": "Oil and Gas",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "est": 5000,
+  "credit": {
+   "artist": "Titosaner",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Texan_oil_and_gas_license_plate.jpg"
+  }
+ },
+ {
+  "id": "tx-space-shuttle",
+  "country": "us",
+  "region": "TX",
+  "kind": "specialty",
+  "name": "Space Shuttle",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "est": 4000,
+  "credit": {
+   "artist": "Thegunkid",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Texas_Space_Shuttle_Plate_2004.png"
+  }
+ },
+ {
+  "id": "tx-1941",
+  "country": "us",
+  "region": "TX",
+  "kind": "vintage",
+  "name": "1941",
+  "mask": "t",
+  "w": 720,
+  "h": 329,
+  "credit": {
+   "artist": "AllenLow",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1941_K82047_20180329_192735.jpg"
+  }
+ },
+ {
+  "id": "pa-visitpa-2004-2025",
+  "country": "us",
+  "region": "PA",
+  "kind": "standard",
+  "name": "visitPA (2004–2025)",
+  "mask": "tb",
+  "w": 720,
+  "h": 386,
+  "share": 0.65,
+  "credit": {
+   "artist": "Pennsylvania Department of Motor Vehicles",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Pennsylvania_2017_license_plate.jpg"
+  }
+ },
+ {
+  "id": "pa-let-freedom-ring-2025-present",
+  "country": "us",
+  "region": "PA",
+  "kind": "standard",
+  "name": "Let Freedom Ring (2025–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 362,
+  "share": 0.08,
+  "credit": {
+   "artist": "Loganberry2024",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:PA_RegistrationPlate_New.png"
+  }
+ },
+ {
+  "id": "pa-blue-yellow-white-1999-2004",
+  "country": "us",
+  "region": "PA",
+  "kind": "standard",
+  "name": "Blue-yellow-white (1999–2004)",
+  "mask": "tb",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Papl8s",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PA_NX-43771.jpg"
+  }
+ },
+ {
+  "id": "pa-animal-friends",
+  "country": "us",
+  "region": "PA",
+  "kind": "specialty",
+  "name": "Animal Friends",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "est": 15000,
+  "credit": {
+   "artist": "PennDOT",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Animal_Friends.jpg"
+  }
+ },
+ {
+  "id": "pa-combat-action-badge",
+  "country": "us",
+  "region": "PA",
+  "kind": "specialty",
+  "name": "Combat Action Badge",
+  "mask": "t",
+  "w": 720,
+  "h": 355,
+  "est": 500,
+  "credit": {
+   "artist": "PennDOT",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PA_Combat_Action_Badge.jpg"
+  }
+ },
+ {
+  "id": "pa-bucknell-university",
+  "country": "us",
+  "region": "PA",
+  "kind": "specialty",
+  "name": "Bucknell University",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "est": 300,
+  "credit": {
+   "artist": "Lieutenant Ramathorn",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PA-Bucknell-University.jpg"
+  }
+ },
+ {
+  "id": "pa-national-ms-society",
+  "country": "us",
+  "region": "PA",
+  "kind": "specialty",
+  "name": "National MS Society",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "est": 500,
+  "credit": {
+   "artist": "Tigerdude",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PA_MS_Optional.jpg"
+  }
+ },
+ {
+  "id": "pa-persian-gulf-war-veteran",
+  "country": "us",
+  "region": "PA",
+  "kind": "specialty",
+  "name": "Persian Gulf War Veteran",
+  "mask": "b",
+  "w": 720,
+  "h": 368,
+  "est": 2000,
+  "credit": {
+   "artist": "Jerry \"Woody\"",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PENNSYLVANIA_PERSIAN_GULF_WAR_VETERAN_Sample_license_plate.jpg"
+  }
+ },
+ {
+  "id": "il-sky-blue-lincoln-2017-present",
+  "country": "us",
+  "region": "IL",
+  "kind": "standard",
+  "name": "Sky blue Lincoln (2017–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "share": 0.45,
+  "credit": {
+   "artist": "SaltyCruton",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Illinois_license_plate.png"
+  }
+ },
+ {
+  "id": "il-school-bus",
+  "country": "us",
+  "region": "IL",
+  "kind": "commercial",
+  "name": "School Bus",
+  "mask": "t",
+  "w": 720,
+  "h": 368,
+  "est": 20000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Illinois_School_Bus_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "il-chicago-bears",
+  "country": "us",
+  "region": "IL",
+  "kind": "specialty",
+  "name": "Chicago Bears",
+  "mask": "t",
+  "w": 720,
+  "h": 379,
+  "est": 20000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:IL_Bears_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "il-chicago-cubs",
+  "country": "us",
+  "region": "IL",
+  "kind": "specialty",
+  "name": "Chicago Cubs",
+  "mask": "t",
+  "w": 720,
+  "h": 365,
+  "est": 15000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Illinois_Cubs_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "il-chicago-bulls",
+  "country": "us",
+  "region": "IL",
+  "kind": "specialty",
+  "name": "Chicago Bulls",
+  "mask": "t",
+  "w": 720,
+  "h": 375,
+  "est": 5000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Illinois_Bulls_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "il-with-god-all-things-are-possible",
+  "country": "us",
+  "region": "IL",
+  "kind": "specialty",
+  "name": "With God All Things Are Possible",
+  "mask": "t",
+  "w": 720,
+  "h": 385,
+  "est": 5000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Illinois_2017_Six_Digit_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "il-alzheimer-s-awareness",
+  "country": "us",
+  "region": "IL",
+  "kind": "specialty",
+  "name": "Alzheimer's Awareness",
+  "mask": "t",
+  "w": 720,
+  "h": 366,
+  "est": 2000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Illinois_Alzheimer%27s_Assn._License_Plate.jpg"
+  }
+ },
+ {
+  "id": "il-environmental-green",
+  "country": "us",
+  "region": "IL",
+  "kind": "specialty",
+  "name": "Environmental (green)",
+  "mask": "t",
+  "w": 720,
+  "h": 377,
+  "est": 5000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Illinois_Green_Environmental_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "il-america-remembers",
+  "country": "us",
+  "region": "IL",
+  "kind": "specialty",
+  "name": "America Remembers",
+  "mask": "t",
+  "w": 720,
+  "h": 376,
+  "est": 10000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Illinois_America_Remembers_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "oh-beautiful-2010-2013",
+  "country": "us",
+  "region": "OH",
+  "kind": "standard",
+  "name": "Beautiful (2010–2013)",
+  "mask": "t",
+  "w": 720,
+  "h": 344,
+  "share": 0.04,
+  "credit": {
+   "artist": "trism (Uploader of Photo on Forum)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Beautiful_Ohio_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "oh-sunburst-2004-2009",
+  "country": "us",
+  "region": "OH",
+  "kind": "standard",
+  "name": "Sunburst (2004–2009)",
+  "mask": "t",
+  "w": 720,
+  "h": 358,
+  "credit": {
+   "artist": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunburst_Ohio_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "oh-bicentennial-2001-2004",
+  "country": "us",
+  "region": "OH",
+  "kind": "standard",
+  "name": "Bicentennial (2001–2004)",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "credit": {
+   "artist": "Qpqqqq",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ohio_license_plate_sample_2001.jpg"
+  }
+ },
+ {
+  "id": "oh-script-1991-1996",
+  "country": "us",
+  "region": "OH",
+  "kind": "standard",
+  "name": "Script (1991–1996)",
+  "mask": "t",
+  "w": 720,
+  "h": 363,
+  "credit": {
+   "artist": "Lieutenant Ramathorn",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:1996_Ohio_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "oh-green-on-white-1985-1990",
+  "country": "us",
+  "region": "OH",
+  "kind": "standard",
+  "name": "Green on white (1985–1990)",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "credit": {
+   "artist": "State of Ohio",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ohio_state_license_plate,_1985%E2%80%931990_series_with_June_1989_sticker_(Morrow_County).png"
+  }
+ },
+ {
+  "id": "oh-1974-seat-belts-fastened",
+  "country": "us",
+  "region": "OH",
+  "kind": "vintage",
+  "name": "1974 Seat Belts Fastened?",
+  "mask": "b",
+  "w": 720,
+  "h": 377,
+  "credit": {
+   "artist": "Jaycarlcooper",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ohio_1974_license_plate_-_Number_803_VB.jpg"
+  }
+ },
+ {
+  "id": "ga-black-on-white-2024-present",
+  "country": "us",
+  "region": "GA",
+  "kind": "standard",
+  "name": "Black on white (2024–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 357,
+  "share": 0.25,
+  "credit": {
+   "artist": "Popcornpal",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:2024_Georgian_license_plate_(TDA9755).jpg"
+  }
+ },
+ {
+  "id": "ga-peach-2012-2024",
+  "country": "us",
+  "region": "GA",
+  "kind": "standard",
+  "name": "Peach (2012–2024)",
+  "mask": "t",
+  "w": 720,
+  "h": 345,
+  "share": 0.45,
+  "credit": {
+   "artist": "Popcornpal",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Georgia_RXK8223.jpg"
+  }
+ },
+ {
+  "id": "ga-peach-2007-2012",
+  "country": "us",
+  "region": "GA",
+  "kind": "standard",
+  "name": "Peach (2007–2012)",
+  "mask": "t",
+  "w": 720,
+  "h": 377,
+  "credit": {
+   "artist": "Jaycarlcooper",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2007_Georgia_license_plate_AXT_5757.jpg"
+  }
+ },
+ {
+  "id": "ga-peach-1998-2003",
+  "country": "us",
+  "region": "GA",
+  "kind": "standard",
+  "name": "Peach (1998–2003)",
+  "mask": "t",
+  "w": 720,
+  "h": 377,
+  "credit": {
+   "artist": "Jaycarlcooper",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1998_Georgia_license_plate_75181_QE.jpg"
+  }
+ },
+ {
+  "id": "ga-florida-state-university",
+  "country": "us",
+  "region": "GA",
+  "kind": "specialty",
+  "name": "Florida State University",
+  "mask": "t",
+  "w": 720,
+  "h": 354,
+  "est": 300,
+  "credit": {
+   "artist": "Jamesashmore",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Georgia_Florida_State_University.jpg"
+  }
+ },
+ {
+  "id": "ga-uga-bulldogs",
+  "country": "us",
+  "region": "GA",
+  "kind": "specialty",
+  "name": "UGA Bulldogs",
+  "mask": "tb",
+  "w": 720,
+  "h": 360,
+  "est": 80000,
+  "credit": {
+   "artist": "Sample Sample",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Georgia_Bulldogs_Sample_98.jpg"
+  }
+ },
+ {
+  "id": "ga-georgia-tech",
+  "country": "us",
+  "region": "GA",
+  "kind": "specialty",
+  "name": "Georgia Tech",
+  "mask": "tb",
+  "w": 720,
+  "h": 360,
+  "est": 15000,
+  "credit": {
+   "artist": "Sample Sample",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Georgia_GT_Sample_98.jpg"
+  }
+ },
+ {
+  "id": "ga-trout-unlimited",
+  "country": "us",
+  "region": "GA",
+  "kind": "specialty",
+  "name": "Trout Unlimited",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "est": 5000,
+  "credit": {
+   "artist": "Sample Sample",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Georgia_Trout_Unlimited_Sample_98.jpg"
+  }
+ },
+ {
+  "id": "ga-back-the-badge",
+  "country": "us",
+  "region": "GA",
+  "kind": "specialty",
+  "name": "Back the Badge",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "est": 20000,
+  "credit": {
+   "artist": "Popcornpal",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Georgia_GAH823_Back_the_Badge.jpg"
+  }
+ },
+ {
+  "id": "ga-wildlife-quail",
+  "country": "us",
+  "region": "GA",
+  "kind": "specialty",
+  "name": "Wildlife (quail)",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "est": 10000,
+  "credit": {
+   "artist": "Mr. License Plate",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1996-2003_Georgia_license_plate_Wildlife.jpg"
+  }
+ },
+ {
+  "id": "nc-first-in-flight-2015-present",
+  "country": "us",
+  "region": "NC",
+  "kind": "standard",
+  "name": "First in Flight (2015–present)",
+  "mask": "b",
+  "w": 720,
+  "h": 360,
+  "share": 0.75,
+  "credit": {
+   "artist": "Jettacar",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2020_North_Carolina_License_Plate.png"
+  }
+ },
+ {
+  "id": "nc-first-in-freedom-optional",
+  "country": "us",
+  "region": "NC",
+  "kind": "standard",
+  "name": "First in Freedom (optional)",
+  "mask": "b",
+  "w": 720,
+  "h": 356,
+  "share": 0.1,
+  "credit": {
+   "artist": "Dickelbers",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2018_North_Carolina_license_plate_PFT-7753.jpg"
+  }
+ },
+ {
+  "id": "nc-1982-red-on-yellow",
+  "country": "us",
+  "region": "NC",
+  "kind": "vintage",
+  "name": "1982 red on yellow",
+  "mask": "t",
+  "w": 720,
+  "h": 363,
+  "credit": {
+   "artist": "Oldfan123456",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NC1982Plate.jpg"
+  }
+ },
+ {
+  "id": "nc-1974-green-on-white",
+  "country": "us",
+  "region": "NC",
+  "kind": "vintage",
+  "name": "1974 green on white",
+  "mask": "b",
+  "w": 720,
+  "h": 358,
+  "credit": {
+   "artist": "State of N.C.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:1974_North_Carolina_license_plate.png"
+  }
+ },
+ {
+  "id": "nc-1960-drive-safely",
+  "country": "us",
+  "region": "NC",
+  "kind": "vintage",
+  "name": "1960 Drive Safely",
+  "mask": "b",
+  "w": 720,
+  "h": 354,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1960_North_Carolina_license_plate.JPG"
+  }
+ },
+ {
+  "id": "mi-pure-2013-present",
+  "country": "us",
+  "region": "MI",
+  "kind": "standard",
+  "name": "Pure (2013–present)",
+  "mask": "tb",
+  "w": 720,
+  "h": 360,
+  "share": 0.4,
+  "credit": {
+   "artist": "Jtplates",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:2017_Michigan_state_license_plate,_DNJ-0955.jpg"
+  }
+ },
+ {
+  "id": "mi-blue-on-white-2007-2013",
+  "country": "us",
+  "region": "MI",
+  "kind": "standard",
+  "name": "Blue on white (2007–2013)",
+  "mask": "tb",
+  "w": 720,
+  "h": 360,
+  "share": 0.08,
+  "credit": {
+   "artist": "State of Michigan",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Michigan_license_plate_2008.jpg"
+  }
+ },
+ {
+  "id": "mi-great-lakes-blue-1983-2007",
+  "country": "us",
+  "region": "MI",
+  "kind": "standard",
+  "name": "Great Lakes blue (1983–2007)",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "share": 0.02,
+  "credit": {
+   "artist": "Tony de Corti",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:MI_Blue_Plate.jpg"
+  }
+ },
+ {
+  "id": "mi-water-winter-wonderland",
+  "country": "us",
+  "region": "MI",
+  "kind": "specialty",
+  "name": "Water-Winter Wonderland",
+  "mask": "t",
+  "w": 720,
+  "h": 384,
+  "est": 400000,
+  "credit": {
+   "artist": "KaveretFan",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2022MichiganWater-WinterWonderlandLicensePlate.png"
+  }
+ },
+ {
+  "id": "mi-green-water-wonderland",
+  "country": "us",
+  "region": "MI",
+  "kind": "specialty",
+  "name": "Green Water Wonderland",
+  "mask": "t",
+  "w": 720,
+  "h": 359,
+  "est": 80000,
+  "credit": {
+   "artist": "Michigan Department of State",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Green_%22Water_Wonderland%22_Michigan_license_plate.png"
+  }
+ },
+ {
+  "id": "mi-great-lakes-splendor",
+  "country": "us",
+  "region": "MI",
+  "kind": "specialty",
+  "name": "Great Lakes Splendor",
+  "mask": "t",
+  "w": 720,
+  "h": 369,
+  "est": 50000,
+  "credit": {
+   "artist": "DontCallMeLateForDinner",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Michigan_Great_Lakes_Splendor_license_plate.jpg"
+  }
+ },
+ {
+  "id": "mi-great-lake-state-black",
+  "country": "us",
+  "region": "MI",
+  "kind": "specialty",
+  "name": "Great Lake State (black)",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "est": 40000,
+  "credit": {
+   "artist": "Rwinde",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Michigan_Great_Lake_State_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "mi-spectacular-peninsulas",
+  "country": "us",
+  "region": "MI",
+  "kind": "specialty",
+  "name": "Spectacular Peninsulas",
+  "mask": "t",
+  "w": 720,
+  "h": 357,
+  "est": 20000,
+  "credit": {
+   "artist": "WillisMoon",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Michigan_Spectacular_Peninsulas_license_plate.jpg"
+  }
+ },
+ {
+  "id": "nj-garden-state-yellow-1992-present",
+  "country": "us",
+  "region": "NJ",
+  "kind": "standard",
+  "name": "Garden State yellow (1992–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "share": 0.85,
+  "credit": {
+   "artist": "State of New Jersey",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:New_Jersey_sample_license_plate,_2019.png"
+  }
+ },
+ {
+  "id": "nj-garden-state-buff-1979-1992",
+  "country": "us",
+  "region": "NJ",
+  "kind": "standard",
+  "name": "Garden State buff (1979–1992)",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Holland with Boston",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:1988_New_Jersey_license_plate.jpg"
+  }
+ },
+ {
+  "id": "nj-first-aider",
+  "country": "us",
+  "region": "NJ",
+  "kind": "specialty",
+  "name": "First Aider",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "est": 5000,
+  "credit": {
+   "artist": "Mr.choppers",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NJ_First_Aider_license_plate.jpg"
+  }
+ },
+ {
+  "id": "nj-historic",
+  "country": "us",
+  "region": "NJ",
+  "kind": "special",
+  "name": "Historic",
+  "mask": "t",
+  "w": 720,
+  "h": 362,
+  "est": 10000,
+  "credit": {
+   "artist": "Lemongrass Gogulope",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NJ_2000_Historic.jpg"
+  }
+ },
+ {
+  "id": "nj-farm-use",
+  "country": "us",
+  "region": "NJ",
+  "kind": "special",
+  "name": "Farm Use",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "est": 5000,
+  "credit": {
+   "artist": "Lemongrass Gogulope",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NJ_2004_Farm_Use.jpg"
+  }
+ },
+ {
+  "id": "nj-1973-buff",
+  "country": "us",
+  "region": "NJ",
+  "kind": "vintage",
+  "name": "1973 buff",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Holland with Boston",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:1973_New_Jersey_license_plate.jpg"
+  }
+ },
+ {
+  "id": "va-blue-on-white-2002-present",
+  "country": "us",
+  "region": "VA",
+  "kind": "standard",
+  "name": "Blue on white (2002–present)",
+  "mask": "tb",
+  "w": 720,
+  "h": 378,
+  "share": 0.6,
+  "credit": {
+   "artist": "Virginian DMV",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Virginia_2016_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "va-blue-on-white-1979-1992",
+  "country": "us",
+  "region": "VA",
+  "kind": "standard",
+  "name": "Blue on white (1979–1992)",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Monroe Dictator",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1980_Virginia_license_plate_ZUU-899.jpg"
+  }
+ },
+ {
+  "id": "va-jamestown-400th",
+  "country": "us",
+  "region": "VA",
+  "kind": "specialty",
+  "name": "Jamestown 400th",
+  "mask": "t",
+  "w": 720,
+  "h": 329,
+  "est": 20000,
+  "credit": {
+   "artist": "Rfc1394",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Virginia_2GAT123_sample_license_plate_2007.png"
+  }
+ },
+ {
+  "id": "va-chesapeake-bay",
+  "country": "us",
+  "region": "VA",
+  "kind": "specialty",
+  "name": "Chesapeake Bay",
+  "mask": "t",
+  "w": 720,
+  "h": 359,
+  "est": 30000,
+  "credit": {
+   "artist": "Spixelic",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Virginia_2002_license_plate_7537-BAY.png"
+  }
+ },
+ {
+  "id": "va-1976-bicentennial",
+  "country": "us",
+  "region": "VA",
+  "kind": "vintage",
+  "name": "1976 Bicentennial",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Monroe Dictator",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1976_Virginia_license_plate_111_112.jpg"
+  }
+ },
+ {
+  "id": "va-1966-white-on-black",
+  "country": "us",
+  "region": "VA",
+  "kind": "vintage",
+  "name": "1966 white on black",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Virginian_license_plate_(1966,_graphic).png"
+  }
+ },
+ {
+  "id": "ma-basketball-hall-of-fame",
+  "country": "us",
+  "region": "MA",
+  "kind": "specialty",
+  "name": "Basketball Hall of Fame",
+  "mask": "t",
+  "w": 720,
+  "h": 368,
+  "est": 1000,
+  "credit": {
+   "artist": "Whaldude",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Basketball_Hall_of_Fame_Mass.png"
+  }
+ },
+ {
+  "id": "ma-boston-bruins",
+  "country": "us",
+  "region": "MA",
+  "kind": "specialty",
+  "name": "Boston Bruins",
+  "mask": "t",
+  "w": 720,
+  "h": 368,
+  "est": 8000,
+  "credit": {
+   "artist": "Whaldude",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boston_Bruins_Plate_Mass.png"
+  }
+ },
+ {
+  "id": "ma-boston-celtics",
+  "country": "us",
+  "region": "MA",
+  "kind": "specialty",
+  "name": "Boston Celtics",
+  "mask": "t",
+  "w": 720,
+  "h": 368,
+  "est": 6000,
+  "credit": {
+   "artist": "Whaldude",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Celtics_2_Mass.png"
+  }
+ },
+ {
+  "id": "ma-cape-cod-and-islands",
+  "country": "us",
+  "region": "MA",
+  "kind": "specialty",
+  "name": "Cape Cod & Islands",
+  "mask": "t",
+  "w": 720,
+  "h": 350,
+  "est": 70000,
+  "credit": {
+   "artist": "H.Wolfgang",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:License_plates_of_Massachusetts_2766_(cropped).jpg"
+  }
+ },
+ {
+  "id": "ma-250-years-of-independence",
+  "country": "us",
+  "region": "MA",
+  "kind": "specialty",
+  "name": "250 Years of Independence",
+  "mask": "t",
+  "w": 720,
+  "h": 353,
+  "est": 8000,
+  "credit": {
+   "artist": "DT93",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Massachusetts_250_Years_Independence.jpg"
+  }
+ },
+ {
+  "id": "ma-boston-red-sox",
+  "country": "us",
+  "region": "MA",
+  "kind": "specialty",
+  "name": "Boston Red Sox",
+  "mask": "t",
+  "w": 720,
+  "h": 343,
+  "est": 15000,
+  "credit": {
+   "artist": "DT93",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Massachusetts_RedSox.jpg"
+  }
+ },
+ {
+  "id": "ma-antique",
+  "country": "us",
+  "region": "MA",
+  "kind": "special",
+  "name": "Antique",
+  "mask": "t",
+  "w": 720,
+  "h": 322,
+  "est": 15000,
+  "credit": {
+   "artist": "DT93",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Massachusetts_Antique.jpg"
+  }
+ },
+ {
+  "id": "ma-red-on-white-1970s",
+  "country": "us",
+  "region": "MA",
+  "kind": "vintage",
+  "name": "Red on white (1970s)",
+  "mask": "b",
+  "w": 720,
+  "h": 352,
+  "credit": {
+   "artist": "Goodharbor",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mass_Plate_Red_on_White_V329.jpg"
+  }
+ },
+ {
+  "id": "ma-spirit-of-america-1987-present",
+  "country": "us",
+  "region": "MA",
+  "kind": "standard",
+  "name": "Spirit of America (1987–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 366,
+  "share": 0.85,
+  "credit": {
+   "artist": "ZcarstvnzAuthor of original photo: Dickelbers",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Massachusetts_2011_license_plate.png"
+  }
+ },
+ {
+  "id": "ma-green-on-white-1977-1987",
+  "country": "us",
+  "region": "MA",
+  "kind": "standard",
+  "name": "Green on white (1977–1987)",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "State of Massachusetts",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Massachusetts_license_plate,_1977%E2%80%931993_series_with_2005_sticker.png"
+  }
+ },
+ {
+  "id": "ma-nantucket-island",
+  "country": "us",
+  "region": "MA",
+  "kind": "specialty",
+  "name": "Nantucket Island",
+  "mask": "t",
+  "w": 720,
+  "h": 358,
+  "est": 4000,
+  "credit": {
+   "artist": "Whaldude",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nantucket_Plate_Mass.png"
+  }
+ },
+ {
+  "id": "ma-zoo-new-england",
+  "country": "us",
+  "region": "MA",
+  "kind": "specialty",
+  "name": "Zoo New England",
+  "mask": "t",
+  "w": 720,
+  "h": 347,
+  "est": 2000,
+  "credit": {
+   "artist": "DT93",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Massachusetts_Zoo_England.jpg"
+  }
+ },
+ {
+  "id": "ma-1961-mass",
+  "country": "us",
+  "region": "MA",
+  "kind": "vintage",
+  "name": "1961 MASS",
+  "mask": "t",
+  "w": 720,
+  "h": 366,
+  "credit": {
+   "artist": "JUIer",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mass_1961_plate.jpg"
+  }
+ },
+ {
+  "id": "ma-1940-mass",
+  "country": "us",
+  "region": "MA",
+  "kind": "vintage",
+  "name": "1940 MASS",
+  "mask": "t",
+  "w": 720,
+  "h": 350,
+  "credit": {
+   "artist": "Keltonet",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1940_Massachusetts_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "wa-mount-rainier-2010s-present",
+  "country": "us",
+  "region": "WA",
+  "kind": "standard",
+  "name": "Mount Rainier (2010s–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 368,
+  "share": 0.6,
+  "credit": {
+   "artist": "Zcarstvnz",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Washington_State_License_Plate_2019.jpg"
+  }
+ },
+ {
+  "id": "wa-mount-rainier-red-script-1998-2010",
+  "country": "us",
+  "region": "WA",
+  "kind": "standard",
+  "name": "Mount Rainier, red script (1998–2010)",
+  "mask": "t",
+  "w": 720,
+  "h": 369,
+  "credit": {
+   "artist": "Jaycarlcooper",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Washington_2005_license_plate_-_522-SEP.jpg"
+  }
+ },
+ {
+  "id": "wa-centennial-1987-1998",
+  "country": "us",
+  "region": "WA",
+  "kind": "standard",
+  "name": "Centennial (1987–1998)",
+  "mask": "t",
+  "w": 720,
+  "h": 359,
+  "credit": {
+   "artist": "Pickn528",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1997_Washington_state_license_plate.jpg"
+  }
+ },
+ {
+  "id": "wa-green-on-white-1968-1986",
+  "country": "us",
+  "region": "WA",
+  "kind": "standard",
+  "name": "Green on white (1968–1986)",
+  "mask": "t",
+  "w": 720,
+  "h": 366,
+  "credit": {
+   "artist": "Rod Pearman",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Washington_1987_license_plate_sticker_on_1983-86_base.jpg"
+  }
+ },
+ {
+  "id": "wa-orca-endangered-wildlife",
+  "country": "us",
+  "region": "WA",
+  "kind": "specialty",
+  "name": "Orca (Endangered Wildlife)",
+  "mask": "t",
+  "w": 720,
+  "h": 359,
+  "est": 30000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Washington_Wildlife_license_plate.jpg"
+  }
+ },
+ {
+  "id": "wa-1963-green-on-white",
+  "country": "us",
+  "region": "WA",
+  "kind": "vintage",
+  "name": "1963 green on white",
+  "mask": "b",
+  "w": 720,
+  "h": 372,
+  "credit": {
+   "artist": "Jaycarlcooper",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Washington_1963_license_plate_-_number_MAF_756.jpg"
+  }
+ },
+ {
+  "id": "az-sunset-desert-1996-present",
+  "country": "us",
+  "region": "AZ",
+  "kind": "standard",
+  "name": "Sunset desert (1996–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 354,
+  "share": 0.65,
+  "credit": {
+   "artist": "Dax44",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2005_Arizona_License_Plate.png"
+  }
+ },
+ {
+  "id": "az-maroon-cactus-1980-1996",
+  "country": "us",
+  "region": "AZ",
+  "kind": "standard",
+  "name": "Maroon cactus (1980–1996)",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Marduk",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arizona_license_plate_1980_series.jpg"
+  }
+ },
+ {
+  "id": "az-freedom-flag",
+  "country": "us",
+  "region": "AZ",
+  "kind": "specialty",
+  "name": "Freedom (flag)",
+  "mask": "t",
+  "w": 720,
+  "h": 349,
+  "est": 50000,
+  "credit": {
+   "artist": "CGP Grey",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arizona_%27Freedom%27_Specialty_License_Plate(cropped).jpg"
+  }
+ },
+ {
+  "id": "az-science-center",
+  "country": "us",
+  "region": "AZ",
+  "kind": "specialty",
+  "name": "Science Center",
+  "mask": "tb",
+  "w": 720,
+  "h": 354,
+  "est": 2000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Arizona_Science_Center_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "az-1964-white-on-black",
+  "country": "us",
+  "region": "AZ",
+  "kind": "vintage",
+  "name": "1964 white on black",
+  "mask": "t",
+  "w": 720,
+  "h": 355,
+  "credit": {
+   "artist": "Mpetersn",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:65_Arizona_license_plate.jpg"
+  }
+ },
+ {
+  "id": "az-1935-copper",
+  "country": "us",
+  "region": "AZ",
+  "kind": "vintage",
+  "name": "1935 copper",
+  "mask": "b",
+  "w": 720,
+  "h": 382,
+  "credit": {
+   "artist": "DodgeCaravan17",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1935_Arizona_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "co-white-mountains-2000s-present",
+  "country": "us",
+  "region": "CO",
+  "kind": "standard",
+  "name": "White mountains (2000s–present)",
+  "mask": "b",
+  "w": 720,
+  "h": 359,
+  "share": 0.6,
+  "credit": {
+   "artist": "CA81enjoyer",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Colorado_2018_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "co-green-mountains-1982-1992",
+  "country": "us",
+  "region": "CO",
+  "kind": "standard",
+  "name": "Green mountains (1982–1992)",
+  "mask": "b",
+  "w": 720,
+  "h": 362,
+  "credit": {
+   "artist": "State of Colorado",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:1982%E2%80%931992_series_Colorado_license_plate,_1993.png"
+  }
+ },
+ {
+  "id": "co-ski-country-usa",
+  "country": "us",
+  "region": "CO",
+  "kind": "specialty",
+  "name": "Ski Country USA",
+  "mask": "t",
+  "w": 720,
+  "h": 368,
+  "est": 30000,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Colorado_Ski_Country_USA_plate.jpg"
+  }
+ },
+ {
+  "id": "co-sesquicentennial-2026",
+  "country": "us",
+  "region": "CO",
+  "kind": "specialty",
+  "name": "Sesquicentennial (2026)",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "est": 50000,
+  "credit": {
+   "artist": "https://dmv.colorado.gov/historiccolorado",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Colorado%27s_Sesquicentennial_Over_13_License_Plate_Winner.png"
+  }
+ },
+ {
+  "id": "co-designer-denim",
+  "country": "us",
+  "region": "CO",
+  "kind": "specialty",
+  "name": "Designer (denim)",
+  "mask": "t",
+  "w": 720,
+  "h": 370,
+  "est": 2000,
+  "credit": {
+   "artist": "Zulspl8page",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1994_Colorado_license_plate_H1G5313_denim_designer.jpg"
+  }
+ },
+ {
+  "id": "co-1976-centennial",
+  "country": "us",
+  "region": "CO",
+  "kind": "vintage",
+  "name": "1976 Centennial",
+  "mask": "b",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "State of Colorado",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Colorado_license_plate_1976_graphic.png"
+  }
+ },
+ {
+  "id": "co-1965-green",
+  "country": "us",
+  "region": "CO",
+  "kind": "vintage",
+  "name": "1965 green",
+  "mask": "b",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Unknown",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Colorado_license_plate_1965_graphic.png"
+  }
+ },
+ {
+  "id": "md-flag-stripe-2016-present",
+  "country": "us",
+  "region": "MD",
+  "kind": "standard",
+  "name": "Flag stripe (2016–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 366,
+  "share": 0.45,
+  "credit": {
+   "artist": "State of Maryland Department of Transportation, Motor Vehicle Administration.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Maryland_license_plate,_2016-series_(7DC0657).png"
+  }
+ },
+ {
+  "id": "md-shield-2005-2016",
+  "country": "us",
+  "region": "MD",
+  "kind": "standard",
+  "name": "Shield (2005–2016)",
+  "mask": "tb",
+  "w": 720,
+  "h": 364,
+  "share": 0.2,
+  "credit": {
+   "artist": "Rouge Falconer",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:2005_Maryland_Sample_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "md-shield-1986-2004",
+  "country": "us",
+  "region": "MD",
+  "kind": "standard",
+  "name": "Shield (1986–2004)",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "credit": {
+   "artist": "Rhombus Alchemy",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Maryland_license_plate,_2004.jpg"
+  }
+ },
+ {
+  "id": "md-treasure-the-chesapeake",
+  "country": "us",
+  "region": "MD",
+  "kind": "specialty",
+  "name": "Treasure the Chesapeake",
+  "mask": "t",
+  "w": 720,
+  "h": 357,
+  "est": 300000,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Maryland_Chesapeake_license_plate.jpg"
+  }
+ },
+ {
+  "id": "md-war-of-1812",
+  "country": "us",
+  "region": "MD",
+  "kind": "specialty",
+  "name": "War of 1812",
+  "mask": "t",
+  "w": 720,
+  "h": 330,
+  "est": 5000,
+  "credit": {
+   "artist": "AnonymousEditor95",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Maryland_War_of_1812_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "md-mensa",
+  "country": "us",
+  "region": "MD",
+  "kind": "specialty",
+  "name": "Mensa",
+  "mask": "t",
+  "w": 720,
+  "h": 365,
+  "est": 100,
+  "credit": {
+   "artist": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PL8_MD_Mensa.gif"
+  }
+ },
+ {
+  "id": "md-amateur-radio",
+  "country": "us",
+  "region": "MD",
+  "kind": "specialty",
+  "name": "Amateur Radio",
+  "mask": "tb",
+  "w": 720,
+  "h": 331,
+  "est": 3000,
+  "credit": {
+   "artist": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PL8_MD_Amradio.gif"
+  }
+ },
+ {
+  "id": "in-in-god-we-trust-optional",
+  "country": "us",
+  "region": "IN",
+  "kind": "standard",
+  "name": "In God We Trust (optional)",
+  "mask": "t",
+  "w": 720,
+  "h": 400,
+  "share": 0.35,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Indiana_In_God_We_Trust_plate.jpg"
+  }
+ },
+ {
+  "id": "in-green-blue-2008-2012",
+  "country": "us",
+  "region": "IN",
+  "kind": "standard",
+  "name": "Green-blue (2008–2012)",
+  "mask": "t",
+  "w": 720,
+  "h": 371,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Indiana_license_plate.jpg"
+  }
+ },
+ {
+  "id": "in-wander-1986-1990",
+  "country": "us",
+  "region": "IN",
+  "kind": "standard",
+  "name": "Wander (1986–1990)",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "credit": {
+   "artist": "Awmcphee",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Indiana_1986_license_plate.jpg"
+  }
+ },
+ {
+  "id": "in-checkered-flag-1979-1982",
+  "country": "us",
+  "region": "IN",
+  "kind": "standard",
+  "name": "Checkered flag (1979–1982)",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Tractordaddy (talk)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:In79platelg.jpg"
+  }
+ },
+ {
+  "id": "in-bicentennial",
+  "country": "us",
+  "region": "IN",
+  "kind": "specialty",
+  "name": "Bicentennial",
+  "mask": "t",
+  "w": 720,
+  "h": 363,
+  "est": 20000,
+  "credit": {
+   "artist": "Indiana Bicentennial Commission and Bureau of Motor Vehicles",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Indiana_Bicentennial_Licence_Plate.jpg"
+  }
+ },
+ {
+  "id": "in-boy-scouts",
+  "country": "us",
+  "region": "IN",
+  "kind": "specialty",
+  "name": "Boy Scouts",
+  "mask": "t",
+  "w": 720,
+  "h": 374,
+  "est": 500,
+  "credit": {
+   "artist": "QuickWittedHare",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Indiana_Boy_Scouts_Sample_License_Plate_from_2000.png"
+  }
+ },
+ {
+  "id": "in-1962-safety-pays",
+  "country": "us",
+  "region": "IN",
+  "kind": "vintage",
+  "name": "1962 Safety Pays",
+  "mask": "b",
+  "w": 720,
+  "h": 361,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1962_Indiana_license_plate.JPG"
+  }
+ },
+ {
+  "id": "tn-blue-tri-star-2022-present",
+  "country": "us",
+  "region": "TN",
+  "kind": "standard",
+  "name": "Blue tri-star (2022–present)",
+  "mask": "tb",
+  "w": 720,
+  "h": 373,
+  "share": 0.7,
+  "credit": {
+   "artist": "Mhuy222",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2022_Tennessee_License_Plate_Base_-_Standard_Automobile.png"
+  }
+ },
+ {
+  "id": "tn-green-hills-2017-2021",
+  "country": "us",
+  "region": "TN",
+  "kind": "standard",
+  "name": "Green hills (2017–2021)",
+  "mask": "t",
+  "w": 720,
+  "h": 362,
+  "share": 0.06,
+  "credit": {
+   "artist": "PlateNerd",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2021_Tennessee_base_plate.jpg"
+  }
+ },
+ {
+  "id": "tn-blue-on-white-1976-1982",
+  "country": "us",
+  "region": "TN",
+  "kind": "standard",
+  "name": "Blue on white (1976–1982)",
+  "mask": "t",
+  "w": 720,
+  "h": 356,
+  "credit": {
+   "artist": "State of Tennessee",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tennessee_license_plate,_1976%E2%80%931982_series_with_March_1981_sticker.png"
+  }
+ },
+ {
+  "id": "tn-friends-of-the-smokies",
+  "country": "us",
+  "region": "TN",
+  "kind": "specialty",
+  "name": "Friends of the Smokies",
+  "mask": "t",
+  "w": 720,
+  "h": 351,
+  "est": 30000,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Tennessee_friends_of_the_smokies_license_plare.jpg"
+  }
+ },
+ {
+  "id": "tn-university-of-alabama",
+  "country": "us",
+  "region": "TN",
+  "kind": "specialty",
+  "name": "University of Alabama",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "est": 2000,
+  "credit": {
+   "artist": "PlateNerd",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:TN_University_of_Alabama_plate.jpg"
+  }
+ },
+ {
+  "id": "tn-ut-volunteers",
+  "country": "us",
+  "region": "TN",
+  "kind": "specialty",
+  "name": "UT Volunteers",
+  "mask": "t",
+  "w": 720,
+  "h": 357,
+  "est": 40000,
+  "credit": {
+   "artist": "PlateNerd",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:TN_Tennessee_Volunteers_plate.jpg"
+  }
+ },
+ {
+  "id": "tn-sounds-good-to-me",
+  "country": "us",
+  "region": "TN",
+  "kind": "specialty",
+  "name": "Sounds Good to Me",
+  "mask": "t",
+  "w": 720,
+  "h": 370,
+  "est": 3000,
+  "credit": {
+   "artist": "PlateNerd",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:TN_SOUNDS_GOOD_TO_ME.jpg"
+  }
+ },
+ {
+  "id": "tn-1962",
+  "country": "us",
+  "region": "TN",
+  "kind": "vintage",
+  "name": "1962",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1962_Tennessee_license_plate_12-3262.jpg"
+  }
+ },
+ {
+  "id": "wi-america-s-dairyland-2000-present",
+  "country": "us",
+  "region": "WI",
+  "kind": "standard",
+  "name": "America's Dairyland (2000–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "share": 0.75,
+  "credit": {
+   "artist": "GDog507",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2024_Wisconsin_Passenger_AXS-2802.jpg"
+  }
+ },
+ {
+  "id": "wi-green-bay-packers",
+  "country": "us",
+  "region": "WI",
+  "kind": "specialty",
+  "name": "Green Bay Packers",
+  "mask": "t",
+  "w": 720,
+  "h": 363,
+  "est": 40000,
+  "credit": {
+   "artist": "ItzAires",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Green_bay_Packers_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "wi-milwaukee-brewers",
+  "country": "us",
+  "region": "WI",
+  "kind": "specialty",
+  "name": "Milwaukee Brewers",
+  "mask": "t",
+  "w": 720,
+  "h": 368,
+  "est": 8000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Wisconsin_Brewers_Glove_New_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "wi-ice-age-trail",
+  "country": "us",
+  "region": "WI",
+  "kind": "specialty",
+  "name": "Ice Age Trail",
+  "mask": "t",
+  "w": 720,
+  "h": 367,
+  "est": 1000,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:WI_Ice_Age_Trail_plate.jpg"
+  }
+ },
+ {
+  "id": "wi-road-america",
+  "country": "us",
+  "region": "WI",
+  "kind": "specialty",
+  "name": "Road America",
+  "mask": "t",
+  "w": 720,
+  "h": 366,
+  "est": 1500,
+  "credit": {
+   "artist": "MrSchimpf",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wisconsin_%22Road_America%22_license_plate.jpg"
+  }
+ },
+ {
+  "id": "wi-menominee-nation",
+  "country": "us",
+  "region": "WI",
+  "kind": "tribal",
+  "name": "Menominee Nation",
+  "mask": "t",
+  "w": 720,
+  "h": 365,
+  "est": 1500,
+  "credit": {
+   "artist": "GDog507",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2022_Wisconsin_Menominee_Tribal_Plate_122.jpg"
+  }
+ },
+ {
+  "id": "wi-ho-chunk-nation",
+  "country": "us",
+  "region": "WI",
+  "kind": "tribal",
+  "name": "Ho-Chunk Nation",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "est": 1500,
+  "credit": {
+   "artist": "Tholle33",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:WI_Ho-Chunk_Nation_plate.jpg"
+  }
+ },
+ {
+  "id": "wi-lac-courte-oreilles-ojibwe",
+  "country": "us",
+  "region": "WI",
+  "kind": "tribal",
+  "name": "Lac Courte Oreilles Ojibwe",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "est": 1000,
+  "credit": {
+   "artist": "GDog507",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2014_Wisconsin_Lac_Courte_Oreilles_Tribal_Plate_A549.jpg"
+  }
+ },
+ {
+  "id": "mn-10-000-lakes-2000s-present",
+  "country": "us",
+  "region": "MN",
+  "kind": "standard",
+  "name": "10,000 Lakes (2000s–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "share": 0.7,
+  "credit": {
+   "artist": "Drake317",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:ABC_123_currently_MN_plate_from_my_collection.png"
+  }
+ },
+ {
+  "id": "mn-explore-1987-2000",
+  "country": "us",
+  "region": "MN",
+  "kind": "standard",
+  "name": "Explore (1987–2000)",
+  "mask": "t",
+  "w": 720,
+  "h": 369,
+  "credit": {
+   "artist": "Jaycarlcooper",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Minnesota_1995_license_plate_-_787-HDD.jpg"
+  }
+ },
+ {
+  "id": "mn-dwi-whiskey-plate",
+  "country": "us",
+  "region": "MN",
+  "kind": "special",
+  "name": "DWI \"whiskey\" plate",
+  "mask": "t",
+  "w": 720,
+  "h": 387,
+  "est": 15000,
+  "credit": {
+   "artist": "Bellczar",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:MN_drunk_plate.jpg"
+  }
+ },
+ {
+  "id": "mn-1977-red-on-white",
+  "country": "us",
+  "region": "MN",
+  "kind": "vintage",
+  "name": "1977 red on white",
+  "mask": "b",
+  "w": 720,
+  "h": 372,
+  "credit": {
+   "artist": "Jaycarlcooper",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Minnesota_1977_license_plate_-_ES_9550.jpg"
+  }
+ },
+ {
+  "id": "mn-1953-10-000-lakes",
+  "country": "us",
+  "region": "MN",
+  "kind": "vintage",
+  "name": "1953 10,000 Lakes",
+  "mask": "b",
+  "w": 720,
+  "h": 356,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1953_Minnesota_license_plate.JPG"
+  }
+ },
+ {
+  "id": "mo-show-me-blue-2008-present",
+  "country": "us",
+  "region": "MO",
+  "kind": "standard",
+  "name": "Show-Me blue (2008–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 374,
+  "share": 0.65,
+  "credit": {
+   "artist": "Gf95750",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Missouri_license_plate_4BK91L.jpg"
+  }
+ },
+ {
+  "id": "mo-maroon-1980-1996",
+  "country": "us",
+  "region": "MO",
+  "kind": "standard",
+  "name": "Maroon (1980–1996)",
+  "mask": "t",
+  "w": 720,
+  "h": 368,
+  "credit": {
+   "artist": "EpixRu",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Missouri_1997_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "mo-bicentennial-2021",
+  "country": "us",
+  "region": "MO",
+  "kind": "specialty",
+  "name": "Bicentennial (2021)",
+  "mask": "t",
+  "w": 720,
+  "h": 410,
+  "est": 30000,
+  "credit": {
+   "artist": "The State Historical Society of Missouri",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Missouri_2021_Bicentennial_License_Plate.png"
+  }
+ },
+ {
+  "id": "mo-bluebird",
+  "country": "us",
+  "region": "MO",
+  "kind": "specialty",
+  "name": "Bluebird",
+  "mask": "t",
+  "w": 720,
+  "h": 374,
+  "est": 5000,
+  "credit": {
+   "artist": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Missouri_Bluebird_WL7G7E.png"
+  }
+ },
+ {
+  "id": "mo-1976",
+  "country": "us",
+  "region": "MO",
+  "kind": "vintage",
+  "name": "1976",
+  "mask": "t",
+  "w": 720,
+  "h": 372,
+  "credit": {
+   "artist": "Jaycarlcooper",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1976_Missouri_license_plate_P4R-441.jpg"
+  }
+ },
+ {
+  "id": "mo-1947",
+  "country": "us",
+  "region": "MO",
+  "kind": "vintage",
+  "name": "1947",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Unknown",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Missouri_license_plate_1947_graphic.png"
+  }
+ },
+ {
+  "id": "la-pelican-2026-present",
+  "country": "us",
+  "region": "LA",
+  "kind": "standard",
+  "name": "Pelican (2026–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 356,
+  "share": 0.04,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Louisiana_2026_license_plate.jpg"
+  }
+ },
+ {
+  "id": "la-sportsman-s-paradise-2000s-2025",
+  "country": "us",
+  "region": "LA",
+  "kind": "standard",
+  "name": "Sportsman's Paradise (2000s–2025)",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "share": 0.65,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:MVX_368.jpg"
+  }
+ },
+ {
+  "id": "la-multicolor-1993-1999",
+  "country": "us",
+  "region": "LA",
+  "kind": "standard",
+  "name": "Multicolor (1993–1999)",
+  "mask": "b",
+  "w": 720,
+  "h": 379,
+  "credit": {
+   "artist": "PenguinCDF",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1994_Louisiana_license_plate_-_651A608.jpg"
+  }
+ },
+ {
+  "id": "la-america-250",
+  "country": "us",
+  "region": "LA",
+  "kind": "specialty",
+  "name": "America 250",
+  "mask": "t",
+  "w": 720,
+  "h": 367,
+  "est": 5000,
+  "credit": {
+   "artist": "SuperSonic338",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Louisiana_America_250_license_plate.jpg"
+  }
+ },
+ {
+  "id": "la-battle-of-new-orleans-bicentennial",
+  "country": "us",
+  "region": "LA",
+  "kind": "specialty",
+  "name": "Battle of New Orleans Bicentennial",
+  "mask": "tb",
+  "w": 720,
+  "h": 364,
+  "est": 2000,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Louisiana_Battle_Of_New_Orleans_Bicentennial_Plate.jpg"
+  }
+ },
+ {
+  "id": "la-our-environment-our-future",
+  "country": "us",
+  "region": "LA",
+  "kind": "specialty",
+  "name": "Our Environment, Our Future",
+  "mask": "t",
+  "w": 720,
+  "h": 354,
+  "est": 10000,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Louisiana_Our_Environment_Our_Future_license_plate.jpg"
+  }
+ },
+ {
+  "id": "la-1977-bayou-state",
+  "country": "us",
+  "region": "LA",
+  "kind": "vintage",
+  "name": "1977 Bayou State",
+  "mask": "b",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Unknown",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Louisiana_license_plate_1977_graphic.png"
+  }
+ },
+ {
+  "id": "la-1970-red-on-white",
+  "country": "us",
+  "region": "LA",
+  "kind": "vintage",
+  "name": "1970 red on white",
+  "mask": "b",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Unknown",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Louisiana_license_plate_1970_graphic.png"
+  }
+ },
+ {
+  "id": "ky-skyline-2021-present",
+  "country": "us",
+  "region": "KY",
+  "kind": "standard",
+  "name": "Skyline (2021–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 343,
+  "share": 0.5,
+  "credit": {
+   "artist": "Bramwellelijah7",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Kentucky_License_Plate_2021.jpg"
+  }
+ },
+ {
+  "id": "ky-unbridled-spirit-2005-2016",
+  "country": "us",
+  "region": "KY",
+  "kind": "standard",
+  "name": "Unbridled Spirit (2005–2016)",
+  "mask": "t",
+  "w": 720,
+  "h": 358,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Kentucky_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ky-blue-on-white-1977-1983",
+  "country": "us",
+  "region": "KY",
+  "kind": "standard",
+  "name": "Blue on white (1977–1983)",
+  "mask": "t",
+  "w": 720,
+  "h": 359,
+  "credit": {
+   "artist": "Commonwealth of Kentucky",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Kentucky_license_plate,_1977%E2%80%931983_series_with_February_1982_sticker_(Jefferson_County).png"
+  }
+ },
+ {
+  "id": "ky-kentucky-colonel",
+  "country": "us",
+  "region": "KY",
+  "kind": "specialty",
+  "name": "Kentucky Colonel",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "est": 3000,
+  "credit": {
+   "artist": "Stonemason",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:License_Plate_Kentucky_Colonel.png"
+  }
+ },
+ {
+  "id": "ky-1955-tour",
+  "country": "us",
+  "region": "KY",
+  "kind": "vintage",
+  "name": "1955 Tour",
+  "mask": "t",
+  "w": 720,
+  "h": 340,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1955_Kentucky_license_plate.jpg"
+  }
+ },
+ {
+  "id": "or-pacific-wonderland",
+  "country": "us",
+  "region": "OR",
+  "kind": "specialty",
+  "name": "Pacific Wonderland",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "est": 100000,
+  "credit": {
+   "artist": "PDXPhotoGuy84",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Oregon_2025_Sesquicentennial_Passenger_License_Plate_with_0A_Prefix.jpg"
+  }
+ },
+ {
+  "id": "or-portland-trail-blazers",
+  "country": "us",
+  "region": "OR",
+  "kind": "specialty",
+  "name": "Portland Trail Blazers",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "est": 10000,
+  "credit": {
+   "artist": "PDXPhotoGuy84",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Oregon_2022_Trail_Blazers_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "or-watch-for-wildlife",
+  "country": "us",
+  "region": "OR",
+  "kind": "specialty",
+  "name": "Watch for Wildlife",
+  "mask": "t",
+  "w": 720,
+  "h": 371,
+  "est": 20000,
+  "credit": {
+   "artist": "Oregon Department of Transportation",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Watch_for_Wildlife_license_plate_(52018879102).jpg"
+  }
+ },
+ {
+  "id": "or-crater-lake",
+  "country": "us",
+  "region": "OR",
+  "kind": "specialty",
+  "name": "Crater Lake",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "est": 50000,
+  "credit": {
+   "artist": "Oregon Department of Transportation",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:New_Crater_Lake_license_plate.jpg"
+  }
+ },
+ {
+  "id": "or-douglas-fir-tree-1988-present",
+  "country": "us",
+  "region": "OR",
+  "kind": "standard",
+  "name": "Douglas fir tree (1988–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 362,
+  "share": 0.6,
+  "credit": {
+   "artist": "ReggaeMan567",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Plate_tree_lg.jpg"
+  }
+ },
+ {
+  "id": "or-oregon-ducks",
+  "country": "us",
+  "region": "OR",
+  "kind": "specialty",
+  "name": "Oregon Ducks",
+  "mask": "tb",
+  "w": 720,
+  "h": 360,
+  "est": 10000,
+  "credit": {
+   "artist": "Oregon Department of Transportation",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ducks_plate.jpg"
+  }
+ },
+ {
+  "id": "or-gray-whale-coastal-playground",
+  "country": "us",
+  "region": "OR",
+  "kind": "specialty",
+  "name": "Gray Whale (Coastal Playground)",
+  "mask": "t",
+  "w": 720,
+  "h": 362,
+  "est": 15000,
+  "credit": {
+   "artist": "Oregon Department of Transportation",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gray_Whale_plate.jpg"
+  }
+ },
+ {
+  "id": "or-keep-it-green",
+  "country": "us",
+  "region": "OR",
+  "kind": "specialty",
+  "name": "Keep It Green",
+  "mask": "tb",
+  "w": 720,
+  "h": 361,
+  "est": 5000,
+  "credit": {
+   "artist": "Oregon Department of Transportation",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Keep_Oregon_Green_license_plate.jpg"
+  }
+ },
+ {
+  "id": "or-salmon",
+  "country": "us",
+  "region": "OR",
+  "kind": "specialty",
+  "name": "Salmon",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "est": 30000,
+  "credit": {
+   "artist": "Oregon Department of Transportation",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Salmon_plate.jpg"
+  }
+ },
+ {
+  "id": "or-publicly-owned-yellow",
+  "country": "us",
+  "region": "OR",
+  "kind": "official",
+  "name": "Publicly Owned (yellow)",
+  "mask": "tb",
+  "w": 720,
+  "h": 359,
+  "est": 5000,
+  "credit": {
+   "artist": "Cody gg 88",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Oregon_Exempt_Publicly_Owned_license_plate_(yellow).jpg"
+  }
+ },
+ {
+  "id": "al-sweet-home-script-1997-2002",
+  "country": "us",
+  "region": "AL",
+  "kind": "standard",
+  "name": "Sweet Home script (1997–2002)",
+  "mask": "tb",
+  "w": 720,
+  "h": 369,
+  "credit": {
+   "artist": "Tomtomgo9292",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:AL_1997.jpg"
+  }
+ },
+ {
+  "id": "al-red-script-1987-1992",
+  "country": "us",
+  "region": "AL",
+  "kind": "standard",
+  "name": "Red script (1987–1992)",
+  "mask": "b",
+  "w": 720,
+  "h": 362,
+  "credit": {
+   "artist": "Alabama Department of Revenue Motor Vehicle Division",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:1988_Alabama_passenger_license_plate.jpg"
+  }
+ },
+ {
+  "id": "al-capitol-dome-1976-1981",
+  "country": "us",
+  "region": "AL",
+  "kind": "standard",
+  "name": "Capitol dome (1976–1981)",
+  "mask": "t",
+  "w": 720,
+  "h": 363,
+  "credit": {
+   "artist": "State of Alabama",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Alabama_license_plate,_1976%E2%80%931981_with_1978_sticker.png"
+  }
+ },
+ {
+  "id": "al-auburn-university",
+  "country": "us",
+  "region": "AL",
+  "kind": "specialty",
+  "name": "Auburn University",
+  "mask": "t",
+  "w": 720,
+  "h": 372,
+  "est": 30000,
+  "credit": {
+   "artist": "Zul32",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2001_Alabama_license_plate_Auburn.jpg"
+  }
+ },
+ {
+  "id": "al-armed-forces-retired",
+  "country": "us",
+  "region": "AL",
+  "kind": "specialty",
+  "name": "Armed Forces Retired",
+  "mask": "t",
+  "w": 720,
+  "h": 362,
+  "est": 2000,
+  "credit": {
+   "artist": "Alabama Department of Revenue Motor Vehicle Division",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:AL_passenger_plate_-_Retired_Military.jpg"
+  }
+ },
+ {
+  "id": "al-1975-heart-of-dixie-yellow",
+  "country": "us",
+  "region": "AL",
+  "kind": "vintage",
+  "name": "1975 Heart of Dixie (yellow)",
+  "mask": "b",
+  "w": 720,
+  "h": 364,
+  "credit": {
+   "artist": "Alabama Department of Revenue Motor Vehicle Division",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Alabama_1975_passenger_plate.jpg"
+  }
+ },
+ {
+  "id": "ut-delicate-arch-2008-present",
+  "country": "us",
+  "region": "UT",
+  "kind": "standard",
+  "name": "Delicate Arch (2008–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 371,
+  "share": 0.55,
+  "credit": {
+   "artist": "Walser.FL",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2021_Utah_Arch_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "ut-skier-1985-1992",
+  "country": "us",
+  "region": "UT",
+  "kind": "standard",
+  "name": "Skier (1985–1992)",
+  "mask": "t",
+  "w": 720,
+  "h": 365,
+  "credit": {
+   "artist": "State of Utah.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Utah_license_plate,_1985%E2%80%931990_series_with_August_2001_sticker.png"
+  }
+ },
+ {
+  "id": "ut-in-god-we-trust",
+  "country": "us",
+  "region": "UT",
+  "kind": "specialty",
+  "name": "In God We Trust",
+  "mask": "t",
+  "w": 720,
+  "h": 363,
+  "est": 50000,
+  "credit": {
+   "artist": "Weatherkidnh",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Utah_In_God_We_Trust_license_plate.png"
+  }
+ },
+ {
+  "id": "ut-arch-centennial-1996-2008",
+  "country": "us",
+  "region": "UT",
+  "kind": "standard",
+  "name": "Arch centennial (1996–2008)",
+  "mask": "t",
+  "w": 720,
+  "h": 353,
+  "credit": {
+   "artist": "58CC",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Utah-License-Plate-Arches-448WAE.jpg"
+  }
+ },
+ {
+  "id": "ut-2002-winter-olympics",
+  "country": "us",
+  "region": "UT",
+  "kind": "specialty",
+  "name": "2002 Winter Olympics",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "est": 5000,
+  "credit": {
+   "artist": "Awmcphee",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Utah_2002_Olympics_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "ut-university-red-u",
+  "country": "us",
+  "region": "UT",
+  "kind": "specialty",
+  "name": "University (red U)",
+  "mask": "tb",
+  "w": 720,
+  "h": 365,
+  "est": 15000,
+  "credit": {
+   "artist": "Zul32",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:UtUofU.JPG"
+  }
+ },
+ {
+  "id": "ut-1984-tan",
+  "country": "us",
+  "region": "UT",
+  "kind": "vintage",
+  "name": "1984 tan",
+  "mask": "b",
+  "w": 720,
+  "h": 379,
+  "credit": {
+   "artist": "Zulspl8page",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Utah_1984_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ks-flat-blue-2018-present",
+  "country": "us",
+  "region": "KS",
+  "kind": "standard",
+  "name": "Flat blue (2018–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "share": 0.6,
+  "credit": {
+   "artist": "Stowellg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kansas_License_Plate_Standard_Flat_September_2019.jpg"
+  }
+ },
+ {
+  "id": "ks-capitol-2007-2018",
+  "country": "us",
+  "region": "KS",
+  "kind": "standard",
+  "name": "Capitol (2007–2018)",
+  "mask": "t",
+  "w": 720,
+  "h": 362,
+  "share": 0.1,
+  "credit": {
+   "artist": "Stowellg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kansas_License_Plate_Base_2007-2018_(045_BKR).jpg"
+  }
+ },
+ {
+  "id": "ks-k-state-wildcats",
+  "country": "us",
+  "region": "KS",
+  "kind": "specialty",
+  "name": "K-State Wildcats",
+  "mask": "t",
+  "w": 720,
+  "h": 351,
+  "est": 15000,
+  "credit": {
+   "artist": "Stowellg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kansas_License_Plate_K-State_2nd_Edition_Flat_2022.jpg"
+  }
+ },
+ {
+  "id": "ks-ku-jayhawks",
+  "country": "us",
+  "region": "KS",
+  "kind": "specialty",
+  "name": "KU Jayhawks",
+  "mask": "t",
+  "w": 720,
+  "h": 363,
+  "est": 20000,
+  "credit": {
+   "artist": "Stowellg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kansas_License_Plate_KU_Flat_2022_-_Photo_Credits_to_J_Kevin_Kitzman.jpg"
+  }
+ },
+ {
+  "id": "ks-sunflower",
+  "country": "us",
+  "region": "KS",
+  "kind": "specialty",
+  "name": "Sunflower",
+  "mask": "t",
+  "w": 720,
+  "h": 369,
+  "est": 60000,
+  "credit": {
+   "artist": "Stowellg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2018-2020_Kansas_Vanity_Plate.jpg"
+  }
+ },
+ {
+  "id": "ks-i-like-ike-eisenhower-foundation",
+  "country": "us",
+  "region": "KS",
+  "kind": "specialty",
+  "name": "I Like Ike (Eisenhower Foundation)",
+  "mask": "t",
+  "w": 720,
+  "h": 368,
+  "est": 1000,
+  "credit": {
+   "artist": "Stowellg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kansas_License_Plate_Eisenhower_Foundation_Embossed_2017_-_Photo_by_Tom_Allen.jpg"
+  }
+ },
+ {
+  "id": "ks-agriculture",
+  "country": "us",
+  "region": "KS",
+  "kind": "specialty",
+  "name": "Agriculture",
+  "mask": "t",
+  "w": 720,
+  "h": 352,
+  "est": 3000,
+  "credit": {
+   "artist": "Cloud County, Kansas Treasurers Office",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kansas_Agriculture_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "ks-autism-awareness",
+  "country": "us",
+  "region": "KS",
+  "kind": "specialty",
+  "name": "Autism Awareness",
+  "mask": "t",
+  "w": 720,
+  "h": 354,
+  "est": 3000,
+  "credit": {
+   "artist": "Stowellg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kansas_License_Plate_Autism_Awareness_Flat_2020_-_Photo_Credits_to_Jason_Smith.jpg"
+  }
+ },
+ {
+  "id": "ne-sesquicentennial-2017-2022",
+  "country": "us",
+  "region": "NE",
+  "kind": "standard",
+  "name": "Sesquicentennial (2017–2022)",
+  "mask": "t",
+  "w": 720,
+  "h": 362,
+  "share": 0.3,
+  "credit": {
+   "artist": "Ryansmith64",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2017_Nebraska_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "ne-sunset-script-1987-1992",
+  "country": "us",
+  "region": "NE",
+  "kind": "standard",
+  "name": "Sunset script (1987–1992)",
+  "mask": "t",
+  "w": 720,
+  "h": 377,
+  "credit": {
+   "artist": "Jaycarlcooper",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1988_Nebraska_license_plate_2-H1569.jpg"
+  }
+ },
+ {
+  "id": "ne-husker-spirit",
+  "country": "us",
+  "region": "NE",
+  "kind": "specialty",
+  "name": "Husker Spirit",
+  "mask": "t",
+  "w": 720,
+  "h": 358,
+  "est": 60000,
+  "credit": {
+   "artist": "Ryansmith64",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nebraska_license_plate_Husker_Spirit_2017.png"
+  }
+ },
+ {
+  "id": "ne-cornhuskers-go-big-red",
+  "country": "us",
+  "region": "NE",
+  "kind": "specialty",
+  "name": "Cornhuskers (Go Big Red)",
+  "mask": "t",
+  "w": 720,
+  "h": 346,
+  "est": 30000,
+  "credit": {
+   "artist": "Ryansmith64",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nebraska_Husker_license_plate_2011-2016.jpg"
+  }
+ },
+ {
+  "id": "ne-breast-cancer-awareness",
+  "country": "us",
+  "region": "NE",
+  "kind": "specialty",
+  "name": "Breast Cancer Awareness",
+  "mask": "t",
+  "w": 720,
+  "h": 365,
+  "est": 3000,
+  "credit": {
+   "artist": "Ryansmith64",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nebraska_License_Plate_Breast_Cancer_Awareness_2017.png"
+  }
+ },
+ {
+  "id": "ne-1972-cornhusker-state",
+  "country": "us",
+  "region": "NE",
+  "kind": "vintage",
+  "name": "1972 Cornhusker State",
+  "mask": "b",
+  "w": 720,
+  "h": 366,
+  "credit": {
+   "artist": "Christy747",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nebraska_1975_license_plate_sticker_on_1972_license_plate.jpg"
+  }
+ },
+ {
+  "id": "sd-mount-rushmore-2010s-present",
+  "country": "us",
+  "region": "SD",
+  "kind": "standard",
+  "name": "Mount Rushmore (2010s–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 373,
+  "share": 0.65,
+  "credit": {
+   "artist": "Zcarstvnz",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:South_Dakota_2018_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "sd-rushmore-script-1990s",
+  "country": "us",
+  "region": "SD",
+  "kind": "standard",
+  "name": "Rushmore script (1990s)",
+  "mask": "t",
+  "w": 720,
+  "h": 369,
+  "credit": {
+   "artist": "Jaycarlcooper",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:South_Dakota_1996_license_plate_-_1H_0485.jpg"
+  }
+ },
+ {
+  "id": "sd-blue-on-white-1980s",
+  "country": "us",
+  "region": "SD",
+  "kind": "standard",
+  "name": "Blue on white (1980s)",
+  "mask": "b",
+  "w": 720,
+  "h": 362,
+  "credit": {
+   "artist": "Jbirksd",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1986_SD.jpg"
+  }
+ },
+ {
+  "id": "sd-dignity-statue",
+  "country": "us",
+  "region": "SD",
+  "kind": "specialty",
+  "name": "Dignity statue",
+  "mask": "t",
+  "w": 720,
+  "h": 374,
+  "est": 3000,
+  "credit": {
+   "artist": "Jbirksd",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:SD_Dignity.jpg"
+  }
+ },
+ {
+  "id": "sd-cheyenne-river-sioux",
+  "country": "us",
+  "region": "SD",
+  "kind": "tribal",
+  "name": "Cheyenne River Sioux",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "est": 2000,
+  "credit": {
+   "artist": "Jbirksd",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:SD_tribal.jpg"
+  }
+ },
+ {
+  "id": "sd-1974-rushmore",
+  "country": "us",
+  "region": "SD",
+  "kind": "vintage",
+  "name": "1974 Rushmore",
+  "mask": "b",
+  "w": 720,
+  "h": 367,
+  "credit": {
+   "artist": "Jbirksd",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1974_SD.jpg"
+  }
+ },
+ {
+  "id": "ia-farm-scene-2011-present",
+  "country": "us",
+  "region": "IA",
+  "kind": "standard",
+  "name": "Farm scene (2011–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 365,
+  "share": 0.5,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Iowa_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ia-skyline-1997-2011",
+  "country": "us",
+  "region": "IA",
+  "kind": "standard",
+  "name": "Skyline (1997–2011)",
+  "mask": "t",
+  "w": 720,
+  "h": 359,
+  "share": 0.06,
+  "credit": {
+   "artist": "Sarah Irish",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Iowa_registarion_plate_(mid2000-jul2011).png"
+  }
+ },
+ {
+  "id": "ia-blue-1986-1996",
+  "country": "us",
+  "region": "IA",
+  "kind": "standard",
+  "name": "Blue (1986–1996)",
+  "mask": "t",
+  "w": 720,
+  "h": 372,
+  "credit": {
+   "artist": "State of Iowa",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Iowa_license_plate,_1986%E2%80%931996_series_with_November_1994_sticker.png"
+  }
+ },
+ {
+  "id": "ia-green-1979-1985",
+  "country": "us",
+  "region": "IA",
+  "kind": "standard",
+  "name": "Green (1979–1985)",
+  "mask": "t",
+  "w": 720,
+  "h": 377,
+  "credit": {
+   "artist": "Jaycarlcooper",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Iowa_1980_license_plate_-_BGN_804.jpg"
+  }
+ },
+ {
+  "id": "ia-sesquicentennial",
+  "country": "us",
+  "region": "IA",
+  "kind": "specialty",
+  "name": "Sesquicentennial",
+  "mask": "t",
+  "w": 720,
+  "h": 381,
+  "est": 5000,
+  "credit": {
+   "artist": "Jaycarlcooper",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Iowa_1992_Sesquicentennial_license_plate_-_S082488.jpg"
+  }
+ },
+ {
+  "id": "ia-firefighter",
+  "country": "us",
+  "region": "IA",
+  "kind": "specialty",
+  "name": "Firefighter",
+  "mask": "t",
+  "w": 720,
+  "h": 343,
+  "est": 3000,
+  "credit": {
+   "artist": "Jamesashmore",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Iowa_Firefighter_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ia-1953-corn-state",
+  "country": "us",
+  "region": "IA",
+  "kind": "vintage",
+  "name": "1953 Corn State",
+  "mask": "t",
+  "w": 720,
+  "h": 320,
+  "credit": {
+   "artist": "Jaycarlcooper",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Iowa_1953_license_plate_-_Number_57-43049.jpg"
+  }
+ },
+ {
+  "id": "ok-scissortail-flycatcher-2017-present",
+  "country": "us",
+  "region": "OK",
+  "kind": "standard",
+  "name": "Scissortail flycatcher (2017–present)",
+  "mask": "tb",
+  "w": 720,
+  "h": 359,
+  "share": 0.6,
+  "credit": {
+   "artist": "Blue Bird Visions",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PND742.png"
+  }
+ },
+ {
+  "id": "ok-blue-on-white-1989-1994",
+  "country": "us",
+  "region": "OK",
+  "kind": "standard",
+  "name": "Blue on white (1989–1994)",
+  "mask": "b",
+  "w": 720,
+  "h": 371,
+  "credit": {
+   "artist": "Zcarstvnz",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1989_Oklahoma_license_plate_RRS-447.jpg"
+  }
+ },
+ {
+  "id": "ok-cherokee-nation",
+  "country": "us",
+  "region": "OK",
+  "kind": "tribal",
+  "name": "Cherokee Nation",
+  "mask": "t",
+  "w": 720,
+  "h": 386,
+  "est": 60000,
+  "credit": {
+   "artist": "Elwood",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:License_plate_Oklahoma_Cherokee_Nation_772_3C4.jpeg"
+  }
+ },
+ {
+  "id": "ok-cheyenne-and-arapaho-tribes",
+  "country": "us",
+  "region": "OK",
+  "kind": "tribal",
+  "name": "Cheyenne and Arapaho Tribes",
+  "mask": "tb",
+  "w": 720,
+  "h": 379,
+  "est": 5000,
+  "credit": {
+   "artist": "Elwood",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:License_plate_Oklahoma_Cheyenne-Arapaho_CA4_074.jpeg"
+  }
+ },
+ {
+  "id": "ok-home-of-miss-america",
+  "country": "us",
+  "region": "OK",
+  "kind": "specialty",
+  "name": "Home of Miss America",
+  "mask": "t",
+  "w": 720,
+  "h": 350,
+  "est": 500,
+  "credit": {
+   "artist": "John from USA",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Oklahoma_Miss_America_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ok-aviation",
+  "country": "us",
+  "region": "OK",
+  "kind": "specialty",
+  "name": "Aviation",
+  "mask": "t",
+  "w": 720,
+  "h": 369,
+  "est": 5000,
+  "credit": {
+   "artist": "Bugalaman",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:OK_Aviation_Plate.png"
+  }
+ },
+ {
+  "id": "ok-1969-is-ok",
+  "country": "us",
+  "region": "OK",
+  "kind": "vintage",
+  "name": "1969 \"Is OK\"",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1969_OK_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ok-1959-visit",
+  "country": "us",
+  "region": "OK",
+  "kind": "vintage",
+  "name": "1959 Visit",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1959_Oklahoma_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ct-sky-fade-2000-present",
+  "country": "us",
+  "region": "CT",
+  "kind": "standard",
+  "name": "Sky fade (2000–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 356,
+  "share": 0.7,
+  "credit": {
+   "artist": "David Nicholson",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2015_to_Present_Connecticut_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ct-blue-1987-2000",
+  "country": "us",
+  "region": "CT",
+  "kind": "standard",
+  "name": "Blue (1987–2000)",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Kitsap Beach",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Connecticut_1987_Base_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "ct-blue-1976-1987",
+  "country": "us",
+  "region": "CT",
+  "kind": "standard",
+  "name": "Blue (1976–1987)",
+  "mask": "b",
+  "w": 720,
+  "h": 355,
+  "credit": {
+   "artist": "State of Connecticut",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Connecticut_license_plate,_1976%E2%80%931980_series_with_January_1978_sticker.png"
+  }
+ },
+ {
+  "id": "ct-fire-apparatus",
+  "country": "us",
+  "region": "CT",
+  "kind": "special",
+  "name": "Fire Apparatus",
+  "mask": "t",
+  "w": 720,
+  "h": 356,
+  "est": 2000,
+  "credit": {
+   "artist": "Mr.choppers",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Connecticut_Fire_2585.png"
+  }
+ },
+ {
+  "id": "ct-1959-blue",
+  "country": "us",
+  "region": "CT",
+  "kind": "vintage",
+  "name": "1959 blue",
+  "mask": "b",
+  "w": 720,
+  "h": 362,
+  "credit": {
+   "artist": "Stcttolson",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1959_Connecticut_Vehicle_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "ct-1927",
+  "country": "us",
+  "region": "CT",
+  "kind": "vintage",
+  "name": "1927",
+  "mask": "b",
+  "w": 720,
+  "h": 367,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1927_Connecticut_license_plate.jpg"
+  }
+ },
+ {
+  "id": "nv-silver-state-mountains-2001-present",
+  "country": "us",
+  "region": "NV",
+  "kind": "standard",
+  "name": "Silver State mountains (2001–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 352,
+  "share": 0.55,
+  "credit": {
+   "artist": "Just A Car Guy",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2017_Nevada_license_plate.jpg"
+  }
+ },
+ {
+  "id": "nv-home-means-2016-present-optional",
+  "country": "us",
+  "region": "NV",
+  "kind": "standard",
+  "name": "Home Means (2016–present, optional)",
+  "mask": "tb",
+  "w": 720,
+  "h": 369,
+  "share": 0.15,
+  "credit": {
+   "artist": "CA81enjoyer",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nevada_2016_License_Plate.png"
+  }
+ },
+ {
+  "id": "nv-silver-state-1990s",
+  "country": "us",
+  "region": "NV",
+  "kind": "standard",
+  "name": "Silver State (1990s)",
+  "mask": "t",
+  "w": 720,
+  "h": 381,
+  "credit": {
+   "artist": "Jaycarlcooper",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nevada_1998_license_plate_-_876HXZ.jpg"
+  }
+ },
+ {
+  "id": "nv-blue-1982-2000",
+  "country": "us",
+  "region": "NV",
+  "kind": "standard",
+  "name": "Blue (1982–2000)",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Mhuy222",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1984_Nevada_License_plate_Clark_County.png"
+  }
+ },
+ {
+  "id": "nv-vegas-golden-knights",
+  "country": "us",
+  "region": "NV",
+  "kind": "specialty",
+  "name": "Vegas Golden Knights",
+  "mask": "t",
+  "w": 720,
+  "h": 373,
+  "est": 30000,
+  "credit": {
+   "artist": "CA81enjoyer",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nevada_Vegas_Golden_Knight_license_plate.jpg"
+  }
+ },
+ {
+  "id": "nv-las-vegas-centennial",
+  "country": "us",
+  "region": "NV",
+  "kind": "specialty",
+  "name": "Las Vegas Centennial",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "est": 20000,
+  "credit": {
+   "artist": "CA81enjoyer",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nevada_Las_Vegas_Centennial_license_plate.jpg"
+  }
+ },
+ {
+  "id": "nv-1954",
+  "country": "us",
+  "region": "NV",
+  "kind": "vintage",
+  "name": "1954",
+  "mask": "b",
+  "w": 720,
+  "h": 357,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1954_Nevada_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ak-gold-flag-1998-present",
+  "country": "us",
+  "region": "AK",
+  "kind": "standard",
+  "name": "Gold flag (1998–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 358,
+  "share": 0.7,
+  "credit": {
+   "artist": "Zcarstvnz",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alaska_2020_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "ak-bear-1976-1981",
+  "country": "us",
+  "region": "AK",
+  "kind": "standard",
+  "name": "Bear (1976–1981)",
+  "mask": "t",
+  "w": 720,
+  "h": 362,
+  "credit": {
+   "artist": "State of Alaska",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Alaska_license_plate,_1976%E2%80%931980_series_with_1981_sticker.png"
+  }
+ },
+ {
+  "id": "ak-university-nanooks",
+  "country": "us",
+  "region": "AK",
+  "kind": "specialty",
+  "name": "University (Nanooks)",
+  "mask": "t",
+  "w": 720,
+  "h": 342,
+  "est": 1000,
+  "credit": {
+   "artist": "Michael Marteens",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:UAF_Plate.png"
+  }
+ },
+ {
+  "id": "ak-1968-the-great-land",
+  "country": "us",
+  "region": "AK",
+  "kind": "vintage",
+  "name": "1968 The Great Land",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:1968_Alaska_license_plate_0000_sample.jpg"
+  }
+ },
+ {
+  "id": "ak-1966-north-to-the-future",
+  "country": "us",
+  "region": "AK",
+  "kind": "vintage",
+  "name": "1966 North to the Future",
+  "mask": "t",
+  "w": 720,
+  "h": 367,
+  "credit": {
+   "artist": "Piergiuliano Chesi",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:1966_Alaska_license_plate_69306.jpg"
+  }
+ },
+ {
+  "id": "ak-1950",
+  "country": "us",
+  "region": "AK",
+  "kind": "vintage",
+  "name": "1950",
+  "mask": "b",
+  "w": 720,
+  "h": 339,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:1950_Alaska_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ar-the-natural-state-2006-present",
+  "country": "us",
+  "region": "AR",
+  "kind": "standard",
+  "name": "The Natural State (2006–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 353,
+  "share": 0.6,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Arkansas_2011_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ar-red-natural-state-1996-2006",
+  "country": "us",
+  "region": "AR",
+  "kind": "standard",
+  "name": "Red Natural State (1996–2006)",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "State of Arkansas.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:1996%E2%80%932006_series_Arkansas_license_plate,_1998.png"
+  }
+ },
+ {
+  "id": "ar-land-of-opportunity-1978-1988",
+  "country": "us",
+  "region": "AR",
+  "kind": "standard",
+  "name": "Land of Opportunity (1978–1988)",
+  "mask": "t",
+  "w": 720,
+  "h": 359,
+  "credit": {
+   "artist": "State of Arkansas",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Arkansas_license_plate,_1978%E2%80%931988_with_August_1983_sticker.png"
+  }
+ },
+ {
+  "id": "ar-professional-firefighter",
+  "country": "us",
+  "region": "AR",
+  "kind": "specialty",
+  "name": "Professional Firefighter",
+  "mask": "t",
+  "w": 720,
+  "h": 362,
+  "est": 1000,
+  "credit": {
+   "artist": "Michael Cossey",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arkansas_Professional_Firefighter_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "ar-national-guard",
+  "country": "us",
+  "region": "AR",
+  "kind": "specialty",
+  "name": "National Guard",
+  "mask": "t",
+  "w": 720,
+  "h": 341,
+  "est": 3000,
+  "credit": {
+   "artist": "State of Arkansas DMV",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Arkansas_National_Guard_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ar-1960-land-of-opportunity",
+  "country": "us",
+  "region": "AR",
+  "kind": "vintage",
+  "name": "1960 Land of Opportunity",
+  "mask": "t",
+  "w": 720,
+  "h": 356,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1960_Arkansas_license_plate.jpg"
+  }
+ },
+ {
+  "id": "wv-wild-wonderful-2006-present",
+  "country": "us",
+  "region": "WV",
+  "kind": "standard",
+  "name": "Wild, Wonderful (2006–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 369,
+  "share": 0.7,
+  "credit": {
+   "artist": "Corb Moister of Norwich, Vermont",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:West_Virginian_license_plate,_c._2021.jpg"
+  }
+ },
+ {
+  "id": "wv-wild-wonderful-gold-1982-1994",
+  "country": "us",
+  "region": "WV",
+  "kind": "standard",
+  "name": "Wild, Wonderful gold (1982–1994)",
+  "mask": "tb",
+  "w": 720,
+  "h": 363,
+  "credit": {
+   "artist": "State of West Virginia",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:West_Virginia_license_plate,_1982-1994.png"
+  }
+ },
+ {
+  "id": "wv-1967-mountain-state",
+  "country": "us",
+  "region": "WV",
+  "kind": "vintage",
+  "name": "1967 Mountain State",
+  "mask": "b",
+  "w": 720,
+  "h": 358,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1967_West_Virginia_license_plate.jpg"
+  }
+ },
+ {
+  "id": "wv-1963-centennial",
+  "country": "us",
+  "region": "WV",
+  "kind": "vintage",
+  "name": "1963 Centennial",
+  "mask": "b",
+  "w": 720,
+  "h": 361,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1963_West_Virginia_license_plate.jpg"
+  }
+ },
+ {
+  "id": "wv-1909",
+  "country": "us",
+  "region": "WV",
+  "kind": "vintage",
+  "name": "1909",
+  "mask": "t",
+  "w": 720,
+  "h": 348,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1909_West_Virginia_license_plate.jpg"
+  }
+ },
+ {
+  "id": "id-fleet-scenic-base",
+  "country": "us",
+  "region": "ID",
+  "kind": "commercial",
+  "name": "Fleet (scenic base)",
+  "mask": "t",
+  "w": 720,
+  "h": 362,
+  "est": 20000,
+  "credit": {
+   "artist": "CA81enjoyer",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Idaho_Fleet_License_Plate.png"
+  }
+ },
+ {
+  "id": "id-famous-potatoes-mountains-1980s-1991",
+  "country": "us",
+  "region": "ID",
+  "kind": "standard",
+  "name": "Famous Potatoes mountains (1980s–1991)",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "credit": {
+   "artist": "Stcttolson",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1992_Idaho_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "id-old-timer",
+  "country": "us",
+  "region": "ID",
+  "kind": "special",
+  "name": "Old Timer",
+  "mask": "t",
+  "w": 720,
+  "h": 398,
+  "est": 3000,
+  "credit": {
+   "artist": "DicycleUser",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Idaho_Old_Timer_License_Plate.webp"
+  }
+ },
+ {
+  "id": "id-street-rod",
+  "country": "us",
+  "region": "ID",
+  "kind": "special",
+  "name": "Street Rod",
+  "mask": "t",
+  "w": 720,
+  "h": 370,
+  "est": 3000,
+  "credit": {
+   "artist": "DicycleUser",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Idaho_Street_Rod_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "id-1965-famous-potatoes",
+  "country": "us",
+  "region": "ID",
+  "kind": "vintage",
+  "name": "1965 Famous Potatoes",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1965_Idaho_license_plate.JPG"
+  }
+ },
+ {
+  "id": "id-1933",
+  "country": "us",
+  "region": "ID",
+  "kind": "vintage",
+  "name": "1933",
+  "mask": "b",
+  "w": 720,
+  "h": 334,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1933_Idaho_license_plate.jpg"
+  }
+ },
+ {
+  "id": "mt-treasure-state-blue-2010-present",
+  "country": "us",
+  "region": "MT",
+  "kind": "standard",
+  "name": "Treasure State blue (2010–present)",
+  "mask": "b",
+  "w": 720,
+  "h": 366,
+  "share": 0.6,
+  "credit": {
+   "artist": "Broz1014",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Montana_2010%E2%80%932016_standard_license_plate_(old_font).png"
+  }
+ },
+ {
+  "id": "mt-big-sky-mountains-2000-2010",
+  "country": "us",
+  "region": "MT",
+  "kind": "standard",
+  "name": "Big Sky mountains (2000–2010)",
+  "mask": "t",
+  "w": 720,
+  "h": 364,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:6_96872C.jpg"
+  }
+ },
+ {
+  "id": "mt-big-sky-1976-1991",
+  "country": "us",
+  "region": "MT",
+  "kind": "standard",
+  "name": "Big Sky (1976–1991)",
+  "mask": "t",
+  "w": 720,
+  "h": 375,
+  "credit": {
+   "artist": "State of Montana",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Montana_license_plate,_1976%E2%80%931991_series_with_September_1990_sticker.png"
+  }
+ },
+ {
+  "id": "mt-missoula-downtown-406",
+  "country": "us",
+  "region": "MT",
+  "kind": "specialty",
+  "name": "Missoula Downtown (406)",
+  "mask": "t",
+  "w": 720,
+  "h": 347,
+  "est": 2000,
+  "credit": {
+   "artist": "Abrown4055",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:DTD369_Montana,_Missoula_Downtown_Foundation_speciality_plate.jpg"
+  }
+ },
+ {
+  "id": "mt-centennial-remake",
+  "country": "us",
+  "region": "MT",
+  "kind": "specialty",
+  "name": "Centennial remake",
+  "mask": "b",
+  "w": 720,
+  "h": 346,
+  "est": 20000,
+  "credit": {
+   "artist": "Cmhudda",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:MontanaCentennialNewFormat.webp"
+  }
+ },
+ {
+  "id": "mt-1957",
+  "country": "us",
+  "region": "MT",
+  "kind": "vintage",
+  "name": "1957",
+  "mask": "b",
+  "w": 720,
+  "h": 351,
+  "credit": {
+   "artist": "Stcttolson",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1957_Montana_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "wy-university-cowboys",
+  "country": "us",
+  "region": "WY",
+  "kind": "specialty",
+  "name": "University (Cowboys)",
+  "mask": "b",
+  "w": 720,
+  "h": 366,
+  "est": 10000,
+  "credit": {
+   "artist": "Leviasay",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2018_Wyoming_License_Plate_-_University_of_Wyoming.jpg"
+  }
+ },
+ {
+  "id": "wy-centennial-1988-1992",
+  "country": "us",
+  "region": "WY",
+  "kind": "standard",
+  "name": "Centennial (1988–1992)",
+  "mask": "t",
+  "w": 720,
+  "h": 366,
+  "credit": {
+   "artist": "State of Wyoming",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Wyoming_license_plate,_1988-1992.png"
+  }
+ },
+ {
+  "id": "wy-brown-on-gold-1983-1987",
+  "country": "us",
+  "region": "WY",
+  "kind": "standard",
+  "name": "Brown on gold (1983–1987)",
+  "mask": "t",
+  "w": 720,
+  "h": 366,
+  "credit": {
+   "artist": "Leviasay",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1983-1987_Wyoming_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "wy-blue-bucking-horse-1975-1977",
+  "country": "us",
+  "region": "WY",
+  "kind": "standard",
+  "name": "Blue bucking horse (1975–1977)",
+  "mask": "b",
+  "w": 720,
+  "h": 368,
+  "credit": {
+   "artist": "Leviasay",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1975-1977_Wyoming_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "wy-1970-green",
+  "country": "us",
+  "region": "WY",
+  "kind": "vintage",
+  "name": "1970 green",
+  "mask": "b",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1970_Wyoming_license_plate.jpg"
+  }
+ },
+ {
+  "id": "wy-1961-red",
+  "country": "us",
+  "region": "WY",
+  "kind": "vintage",
+  "name": "1961 red",
+  "mask": "b",
+  "w": 720,
+  "h": 356,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1961_Wyoming_license_plate.jpg"
+  }
+ },
+ {
+  "id": "hi-black-on-white-2025-present",
+  "country": "us",
+  "region": "HI",
+  "kind": "standard",
+  "name": "Black on white (2025–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "share": 0.05,
+  "credit": {
+   "artist": "Hawaiian DMV.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hawaiian_sample_license_plate,_2025.png"
+  }
+ },
+ {
+  "id": "hi-rainbow-1991-2025",
+  "country": "us",
+  "region": "HI",
+  "kind": "standard",
+  "name": "Rainbow (1991–2025)",
+  "mask": "t",
+  "w": 720,
+  "h": 352,
+  "share": 0.75,
+  "credit": {
+   "artist": "Zcarstvnz",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hawaii_2015_license_plate.png"
+  }
+ },
+ {
+  "id": "hi-king-kamehameha-1981-1990",
+  "country": "us",
+  "region": "HI",
+  "kind": "standard",
+  "name": "King Kamehameha (1981–1990)",
+  "mask": "t",
+  "w": 720,
+  "h": 377,
+  "credit": {
+   "artist": "State of Hawaii",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hawaiian_license_plate,_1981%E2%80%931990.png"
+  }
+ },
+ {
+  "id": "hi-1969-yellow",
+  "country": "us",
+  "region": "HI",
+  "kind": "vintage",
+  "name": "1969 yellow",
+  "mask": "t",
+  "w": 720,
+  "h": 367,
+  "credit": {
+   "artist": "Walser123",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1969_Hawaii_license_plate_8F-2019.jpg"
+  }
+ },
+ {
+  "id": "hi-1957-aloha-red",
+  "country": "us",
+  "region": "HI",
+  "kind": "vintage",
+  "name": "1957 Aloha red",
+  "mask": "tb",
+  "w": 720,
+  "h": 368,
+  "credit": {
+   "artist": "Jerry \"Woody\" from Edmonton, Canada",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1957_Hawaii_license_plate_5A-4934_Flickr_-_woody1778a.jpg"
+  }
+ },
+ {
+  "id": "hi-1942",
+  "country": "us",
+  "region": "HI",
+  "kind": "vintage",
+  "name": "1942",
+  "mask": "b",
+  "w": 720,
+  "h": 344,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:1942_Hawaiian_license_plate.jpg"
+  }
+ },
+ {
+  "id": "vt-green-mountain-state-1985-present",
+  "country": "us",
+  "region": "VT",
+  "kind": "standard",
+  "name": "Green Mountain State (1985–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 371,
+  "share": 0.8,
+  "credit": {
+   "artist": "Zcarstvnz",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Vermont_2017_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "vt-street-rod",
+  "country": "us",
+  "region": "VT",
+  "kind": "special",
+  "name": "Street Rod",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "est": 500,
+  "credit": {
+   "artist": "Mr.choppers",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Vermont_Street_Rod_sample_plate.png"
+  }
+ },
+ {
+  "id": "vt-municipal-red",
+  "country": "us",
+  "region": "VT",
+  "kind": "official",
+  "name": "Municipal (red)",
+  "mask": "t",
+  "w": 720,
+  "h": 362,
+  "est": 3000,
+  "credit": {
+   "artist": "Eteethan",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Vermont_Municipal_License_Plate_AAR596.jpg"
+  }
+ },
+ {
+  "id": "vt-green-mountains-1977-1984",
+  "country": "us",
+  "region": "VT",
+  "kind": "standard",
+  "name": "Green Mountains (1977–1984)",
+  "mask": "b",
+  "w": 720,
+  "h": 361,
+  "credit": {
+   "artist": "State of Vermont",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vermont_license_plate,_1977%E2%80%931984_series_with_September_1981_sticker.png"
+  }
+ },
+ {
+  "id": "vt-1965-see-vermont",
+  "country": "us",
+  "region": "VT",
+  "kind": "vintage",
+  "name": "1965 See Vermont",
+  "mask": "b",
+  "w": 720,
+  "h": 358,
+  "credit": {
+   "artist": "Mpetersn",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1965_Vermont_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "vt-1933",
+  "country": "us",
+  "region": "VT",
+  "kind": "vintage",
+  "name": "1933",
+  "mask": "t",
+  "w": 720,
+  "h": 345,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1933_Vermont_license_plate.jpg"
+  }
+ },
+ {
+  "id": "nh-old-man-of-the-mountain-1999-present",
+  "country": "us",
+  "region": "NH",
+  "kind": "standard",
+  "name": "Old Man of the Mountain (1999–present)",
+  "mask": "b",
+  "w": 720,
+  "h": 366,
+  "share": 0.8,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:New_Hampshire_license_plate.jpg"
+  }
+ },
+ {
+  "id": "nh-green-on-white-1987-1998",
+  "country": "us",
+  "region": "NH",
+  "kind": "standard",
+  "name": "Green on white (1987–1998)",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "credit": {
+   "artist": "State of New Hampshire",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:New_Hampshire_license_plate,_1989-1998.png"
+  }
+ },
+ {
+  "id": "nh-1973-live-free-or-die",
+  "country": "us",
+  "region": "NH",
+  "kind": "vintage",
+  "name": "1973 Live Free or Die",
+  "mask": "b",
+  "w": 720,
+  "h": 376,
+  "credit": {
+   "artist": "DerHabs",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1973_New_Hampshire_License_Plate_OWN_IT.jpg"
+  }
+ },
+ {
+  "id": "nh-1959-scenic",
+  "country": "us",
+  "region": "NH",
+  "kind": "vintage",
+  "name": "1959 Scenic",
+  "mask": "b",
+  "w": 720,
+  "h": 355,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1959_New_Hampshire_license_plate.jpg"
+  }
+ },
+ {
+  "id": "nh-1926",
+  "country": "us",
+  "region": "NH",
+  "kind": "vintage",
+  "name": "1926",
+  "mask": "t",
+  "w": 720,
+  "h": 326,
+  "credit": {
+   "artist": "Zcarstvnz",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:New_Hampshire_1926_license_plate.jpg"
+  }
+ },
+ {
+  "id": "me-black-on-white-2025-present",
+  "country": "us",
+  "region": "ME",
+  "kind": "standard",
+  "name": "Black on white (2025–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "share": 0.05,
+  "credit": {
+   "artist": "Maine DMV.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sample_license_plate_of_Maine,_2025.png"
+  }
+ },
+ {
+  "id": "me-lobster-1987-1999",
+  "country": "us",
+  "region": "ME",
+  "kind": "standard",
+  "name": "Lobster (1987–1999)",
+  "mask": "t",
+  "w": 720,
+  "h": 358,
+  "credit": {
+   "artist": "State of Maine",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Maine_license_plate,_1987%E2%80%931999_series.png"
+  }
+ },
+ {
+  "id": "me-breast-cancer-awareness",
+  "country": "us",
+  "region": "ME",
+  "kind": "specialty",
+  "name": "Breast Cancer Awareness",
+  "mask": "t",
+  "w": 720,
+  "h": 371,
+  "est": 3000,
+  "credit": {
+   "artist": "Weatherkidnh",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Maine_Breast_Cancer_Vanity.png"
+  }
+ },
+ {
+  "id": "me-1972-vacationland-yellow",
+  "country": "us",
+  "region": "ME",
+  "kind": "vintage",
+  "name": "1972 Vacationland yellow",
+  "mask": "t",
+  "w": 720,
+  "h": 356,
+  "credit": {
+   "artist": "ZcarstvnzAuthor of original photo: The Eyes Of New York from NY, NY, USA",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Maine_1972_license_plate.png"
+  }
+ },
+ {
+  "id": "me-1928",
+  "country": "us",
+  "region": "ME",
+  "kind": "vintage",
+  "name": "1928",
+  "mask": "b",
+  "w": 720,
+  "h": 411,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1928_Maine_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ri-wave-2020s",
+  "country": "us",
+  "region": "RI",
+  "kind": "standard",
+  "name": "Wave (2020s)",
+  "mask": "t",
+  "w": 720,
+  "h": 357,
+  "share": 0.3,
+  "credit": {
+   "artist": "Ethel-Boosh",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Thumbnail-rhode-island-license-plate-design-5.webp"
+  }
+ },
+ {
+  "id": "ri-anchor-ocean-state-1996-2020s",
+  "country": "us",
+  "region": "RI",
+  "kind": "standard",
+  "name": "Anchor Ocean State (1996–2020s)",
+  "mask": "t",
+  "w": 720,
+  "h": 366,
+  "share": 0.4,
+  "credit": {
+   "artist": "Zcarstvnz",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rhode_Island_2013_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "ri-lighthouse-optional",
+  "country": "us",
+  "region": "RI",
+  "kind": "specialty",
+  "name": "Lighthouse (optional)",
+  "mask": "t",
+  "w": 720,
+  "h": 362,
+  "est": 20000,
+  "credit": {
+   "artist": "CanucksWhitecaps",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rhode_Island_licence_plate_(1992-present._Optional,_extra-cost_issue.).JPG"
+  }
+ },
+ {
+  "id": "ri-ocean-state-blue-1980s-1990s",
+  "country": "us",
+  "region": "RI",
+  "kind": "standard",
+  "name": "Ocean State blue (1980s–1990s)",
+  "mask": "b",
+  "w": 720,
+  "h": 377,
+  "credit": {
+   "artist": "Jaycarlcooper",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rhode_Island_1994_license_plate_-_CV-473.jpg"
+  }
+ },
+ {
+  "id": "ri-1967-discover",
+  "country": "us",
+  "region": "RI",
+  "kind": "vintage",
+  "name": "1967 Discover",
+  "mask": "b",
+  "w": 720,
+  "h": 356,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1967_Rhode_Island_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ri-1951",
+  "country": "us",
+  "region": "RI",
+  "kind": "vintage",
+  "name": "1951",
+  "mask": "b",
+  "w": 720,
+  "h": 400,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1951_Rhode_Island_license_plate.JPG"
+  }
+ },
+ {
+  "id": "de-gold-on-blue-1959-present",
+  "country": "us",
+  "region": "DE",
+  "kind": "standard",
+  "name": "Gold on blue (1959–present)",
+  "mask": "b",
+  "w": 720,
+  "h": 364,
+  "share": 0.8,
+  "credit": {
+   "artist": "Lieutenant Ramathorn",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:2013_Delaware_license_plate_122222.jpg"
+  }
+ },
+ {
+  "id": "de-centennial-plate-2009",
+  "country": "us",
+  "region": "DE",
+  "kind": "specialty",
+  "name": "Centennial plate (2009)",
+  "mask": "t",
+  "w": 720,
+  "h": 367,
+  "est": 2000,
+  "credit": {
+   "artist": "Automobile License Plate Collectors Association",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Delaware_2009_Centennial_license_plate-.jpg"
+  }
+ },
+ {
+  "id": "de-senate-majority-whip",
+  "country": "us",
+  "region": "DE",
+  "kind": "official",
+  "name": "Senate Majority Whip",
+  "mask": "tb",
+  "w": 720,
+  "h": 350,
+  "est": 1,
+  "credit": {
+   "artist": "Mckaysalisbury",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Delaware_Whip_Plate.jpg"
+  }
+ },
+ {
+  "id": "de-1952-black-and-white",
+  "country": "us",
+  "region": "DE",
+  "kind": "vintage",
+  "name": "1952 black and white",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Unknown",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Delaware_license_plate_1952_graphic.png"
+  }
+ },
+ {
+  "id": "de-1938",
+  "country": "us",
+  "region": "DE",
+  "kind": "vintage",
+  "name": "1938",
+  "mask": "b",
+  "w": 720,
+  "h": 364,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1938_Delaware_license_plate.jpg"
+  }
+ },
+ {
+  "id": "nm-turquoise-2018-present",
+  "country": "us",
+  "region": "NM",
+  "kind": "standard",
+  "name": "Turquoise (2018–present)",
+  "mask": "b",
+  "w": 720,
+  "h": 357,
+  "share": 0.35,
+  "credit": {
+   "artist": "DodgeCaravan17",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2019_New_Mexico_License_Plate.jpg"
+  }
+ },
+ {
+  "id": "nm-yellow-zia-1991-2018",
+  "country": "us",
+  "region": "NM",
+  "kind": "standard",
+  "name": "Yellow Zia (1991–2018)",
+  "mask": "b",
+  "w": 720,
+  "h": 363,
+  "share": 0.2,
+  "credit": {
+   "artist": "Moonsdebut",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1990_New_Mexico_license_plate_466*KGC_passenger_stamped_on_trailer_base.jpg"
+  }
+ },
+ {
+  "id": "nm-chile-capital-of-the-world",
+  "country": "us",
+  "region": "NM",
+  "kind": "specialty",
+  "name": "Chile Capital of the World",
+  "mask": "b",
+  "w": 720,
+  "h": 357,
+  "est": 60000,
+  "credit": {
+   "artist": "Jtplates",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NM_Chile_2017.jpg"
+  }
+ },
+ {
+  "id": "nm-centennial-2012",
+  "country": "us",
+  "region": "NM",
+  "kind": "specialty",
+  "name": "Centennial (2012)",
+  "mask": "b",
+  "w": 720,
+  "h": 349,
+  "est": 30000,
+  "credit": {
+   "artist": "B.edit24",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2012_New_Mexico_centennial_plate.jpg"
+  }
+ },
+ {
+  "id": "nm-1960-red",
+  "country": "us",
+  "region": "NM",
+  "kind": "vintage",
+  "name": "1960 red",
+  "mask": "b",
+  "w": 720,
+  "h": 368,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1960_New_Mexico_license_plate.jpg"
+  }
+ },
+ {
+  "id": "nm-1951-land-of-enchantment",
+  "country": "us",
+  "region": "NM",
+  "kind": "vintage",
+  "name": "1951 Land of Enchantment",
+  "mask": "b",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Unknown",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:New_Mexico_license_plate_1951_graphic.png"
+  }
+ },
+ {
+  "id": "sc-palmetto-sunrise-2017-present",
+  "country": "us",
+  "region": "SC",
+  "kind": "standard",
+  "name": "Palmetto sunrise (2017–present)",
+  "mask": "b",
+  "w": 720,
+  "h": 355,
+  "share": 0.55,
+  "credit": {
+   "artist": "Eccojams",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:2023_South_Carolina_mail-out_series_passenger_car_rear_license_plate.png"
+  }
+ },
+ {
+  "id": "sc-in-god-we-trust-optional",
+  "country": "us",
+  "region": "SC",
+  "kind": "standard",
+  "name": "In God We Trust (optional)",
+  "mask": "b",
+  "w": 720,
+  "h": 355,
+  "share": 0.2,
+  "credit": {
+   "artist": "Eccojams",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:2016-present_South_Carolina_license_plate_In_God_We_Trust.png"
+  }
+ },
+ {
+  "id": "sc-smiling-faces-beautiful-places-1998-2008",
+  "country": "us",
+  "region": "SC",
+  "kind": "standard",
+  "name": "Smiling Faces, Beautiful Places (1998–2008)",
+  "mask": "tb",
+  "w": 720,
+  "h": 359,
+  "credit": {
+   "artist": "Connorm228",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:SC_Plate_98-08.jpg"
+  }
+ },
+ {
+  "id": "sc-carolina-wren-1990s",
+  "country": "us",
+  "region": "SC",
+  "kind": "standard",
+  "name": "Carolina wren (1990s)",
+  "mask": "b",
+  "w": 720,
+  "h": 378,
+  "credit": {
+   "artist": "Jaycarlcooper",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1994_South_Carolina_license_plate_-_ADJ_630.jpg"
+  }
+ },
+ {
+  "id": "sc-1976-bicentennial",
+  "country": "us",
+  "region": "SC",
+  "kind": "vintage",
+  "name": "1976 Bicentennial",
+  "mask": "tb",
+  "w": 720,
+  "h": 362,
+  "credit": {
+   "artist": "Awmcphee",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:1976_South_Carolina_license_plate_KMZ_219.jpg"
+  }
+ },
+ {
+  "id": "sc-1970-tricentennial",
+  "country": "us",
+  "region": "SC",
+  "kind": "vintage",
+  "name": "1970 Tricentennial",
+  "mask": "tb",
+  "w": 720,
+  "h": 362,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1970_South_Carolina_license_plate.jpg"
+  }
+ },
+ {
+  "id": "nd-badlands-bison-2011-present",
+  "country": "us",
+  "region": "ND",
+  "kind": "standard",
+  "name": "Badlands bison (2011–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 370,
+  "share": 0.7,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:North_Dakota_license_plate.jpg"
+  }
+ },
+ {
+  "id": "nd-centennial-1989-1992",
+  "country": "us",
+  "region": "ND",
+  "kind": "standard",
+  "name": "Centennial (1989–1992)",
+  "mask": "b",
+  "w": 720,
+  "h": 367,
+  "credit": {
+   "artist": "Zakker82",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NDLicensePlate2.jpg"
+  }
+ },
+ {
+  "id": "nd-spirit-lake-tribe",
+  "country": "us",
+  "region": "ND",
+  "kind": "tribal",
+  "name": "Spirit Lake Tribe",
+  "mask": "t",
+  "w": 720,
+  "h": 377,
+  "est": 1000,
+  "credit": {
+   "artist": "Jerry \"Woody\" from Edmonton, Canada",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NORTH_DAKOTA_2010_-SPIRIT_LAKE_INDIAN_TRIBE_LICENSE_PLATE_-_Flickr_-_woody1778a.jpg"
+  }
+ },
+ {
+  "id": "nd-1974-peace-garden-state",
+  "country": "us",
+  "region": "ND",
+  "kind": "vintage",
+  "name": "1974 Peace Garden State",
+  "mask": "t",
+  "w": 720,
+  "h": 358,
+  "credit": {
+   "artist": "State of North Dakota.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:North_Dakota_license_plate,_1974%E2%80%931979_series_with_1979_sticker.png"
+  }
+ },
+ {
+  "id": "nd-1954",
+  "country": "us",
+  "region": "ND",
+  "kind": "vintage",
+  "name": "1954",
+  "mask": "t",
+  "w": 720,
+  "h": 322,
+  "credit": {
+   "artist": "Absecon 49",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1954_North_Dakota_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ms-seal-2024-present",
+  "country": "us",
+  "region": "MS",
+  "kind": "standard",
+  "name": "Seal (2024–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 359,
+  "share": 0.2,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Mississippi_2024_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ms-guitar-2019-2024",
+  "country": "us",
+  "region": "MS",
+  "kind": "standard",
+  "name": "Guitar (2019–2024)",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "share": 0.5,
+  "credit": {
+   "artist": "State of Mississippi",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Mississippi_sample_plate,_2019.png"
+  }
+ },
+ {
+  "id": "ms-riverboat-2012-2018",
+  "country": "us",
+  "region": "MS",
+  "kind": "standard",
+  "name": "Riverboat (2012–2018)",
+  "mask": "t",
+  "w": 720,
+  "h": 367,
+  "credit": {
+   "artist": "SuperSonic337",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Mississippi_2012-2018_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ms-magnolia-1990s",
+  "country": "us",
+  "region": "MS",
+  "kind": "standard",
+  "name": "Magnolia (1990s)",
+  "mask": "t",
+  "w": 720,
+  "h": 379,
+  "credit": {
+   "artist": "Zul32",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1998_Mississippi_license_plate_-_KVK_763.jpg"
+  }
+ },
+ {
+  "id": "ms-state-flag",
+  "country": "us",
+  "region": "MS",
+  "kind": "specialty",
+  "name": "State flag",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "est": 10000,
+  "credit": {
+   "artist": "Lauren Stennis (flag design); State of Mississippi (specimen plate design)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Mississippi_Stennis_Car_Tag.jpg"
+  }
+ },
+ {
+  "id": "ms-biloxi-lighthouse",
+  "country": "us",
+  "region": "MS",
+  "kind": "specialty",
+  "name": "Biloxi Lighthouse",
+  "mask": "t",
+  "w": 720,
+  "h": 362,
+  "est": 15000,
+  "credit": {
+   "artist": "JBAkin",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:MSlighthouseplate.jpg"
+  }
+ },
+ {
+  "id": "ms-governor-s-staff-1976",
+  "country": "us",
+  "region": "MS",
+  "kind": "official",
+  "name": "Governor's Staff (1976)",
+  "mask": "t",
+  "w": 720,
+  "h": 336,
+  "est": 50,
+  "credit": {
+   "artist": "Mississippi Department of Archives and History (Collection: Finch, Charles) Credit: Courtesy of the Mississippi Departme",
+   "license": "No restrictions",
+   "licenseUrl": "https://www.flickr.com/commons/usage/",
+   "source": "https://commons.wikimedia.org/wiki/File:Mississippi_Governor_Cliff_Finch_1976_Staff_license_plate.jpg"
+  }
+ },
+ {
+  "id": "ms-1963-blue-on-white",
+  "country": "us",
+  "region": "MS",
+  "kind": "vintage",
+  "name": "1963 blue on white",
+  "mask": "t",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "Unknown",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mississippi_license_plate_1963_graphic.png"
+  }
+ },
+ {
+  "id": "dc-end-taxation-without-representation-2017-present",
+  "country": "us",
+  "region": "DC",
+  "kind": "standard",
+  "name": "End Taxation Without Representation (2017–present)",
+  "mask": "t",
+  "w": 720,
+  "h": 361,
+  "share": 0.6,
+  "credit": {
+   "artist": "The license plate was created by the District of Columbia Department of Motor Vehicles.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Washington,_D.C._bus_license_plate,_2020.jpg"
+  }
+ },
+ {
+  "id": "dc-taxation-without-representation-2000-2017",
+  "country": "us",
+  "region": "DC",
+  "kind": "standard",
+  "name": "Taxation Without Representation (2000–2017)",
+  "mask": "t",
+  "w": 720,
+  "h": 356,
+  "share": 0.15,
+  "credit": {
+   "artist": "Krokodyl",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Us_reg_dc_2872.JPG"
+  }
+ },
+ {
+  "id": "dc-celebrate-and-discover-1991-2000",
+  "country": "us",
+  "region": "DC",
+  "kind": "standard",
+  "name": "Celebrate & Discover (1991–2000)",
+  "mask": "tb",
+  "w": 720,
+  "h": 360,
+  "credit": {
+   "artist": "District of Columbia",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Washington,_D.C._license_plate,_1997%E2%80%932000_series_with_December_2000_sticker.png"
+  }
+ },
+ {
+  "id": "dc-member-of-congress",
+  "country": "us",
+  "region": "DC",
+  "kind": "official",
+  "name": "Member of Congress",
+  "mask": "tb",
+  "w": 720,
+  "h": 371,
+  "est": 500,
+  "credit": {
+   "artist": "The license plate was created by the District of Columbia Department of Motor Vehicles.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Washington_DC_Congress_license_plate.jpg"
+  }
+ },
+ {
+  "id": "dc-1964-presidential-limousine",
+  "country": "us",
+  "region": "DC",
+  "kind": "vintage",
+  "name": "1964 presidential limousine",
+  "mask": "b",
+  "w": 720,
+  "h": 359,
+  "credit": {
+   "artist": "en:District of Columbia Department of Motor Vehicles",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:GG-300_Kennedy_presidential-limo_license_plate.png"
+  }
+ }
+]
