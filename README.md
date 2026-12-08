@@ -82,6 +82,12 @@ aliases, population) plus a vehicles-per-person figure. Adding Canada, say,
 means a `src/regions/ca.ts`, an entry in `COUNTRIES`, and a
 `data/curated/ca.json`.
 
+## Visitor counts
+
+The live site counts visitors with [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/): no cookies, no personal data, free. `src/analytics.ts` loads Cloudflare's beacon, but only on `mbartonftp.github.io` and only once `CF_WEB_ANALYTICS_TOKEN` holds the site token (the same token serves Georilla, which lives on the same host). It never loads in local development.
+
+In the Cloudflare dashboard (Analytics & Logs > Web Analytics, site `mbartonftp.github.io`), Plateau is the path `/plateau/`. You see page views and visits by country, browser and device. It can't show who finished a round, or scores, because Cloudflare Web Analytics has no custom events. Visitors with ad blockers aren't counted, so the real numbers are a bit higher.
+
 ## Development
 
 TypeScript everywhere, built with Vite, tested with Vitest.

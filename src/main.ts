@@ -1,4 +1,5 @@
 import "./style.css";
+import { startAnalytics } from "./analytics";
 import { dateKey, platesForDay, practicePlates, puzzleNumber } from "./daily";
 import {
   currentIndex,
@@ -409,3 +410,4 @@ document.addEventListener("visibilitychange", () => {
 
 startDaily();
 if (!store.hasSeenHelp()) showHelp();
+startAnalytics();
