@@ -12,7 +12,7 @@ const unpack = (url: string) => {
 
 describe("forwarding to the new address", () => {
   it("goes to the plain page when there's nothing saved", () => {
-    expect(forwardUrl({})).toBe("https://geogames-tau.vercel.app/plateau/");
+    expect(forwardUrl({})).toBe("https://geogam.ing/plateau/");
   });
   it("carries only Plateau's saved keys, intact", () => {
     const saved = savedKeys(memory({ "plateau:v1:stats": '{"played":2}', "plateau:v1:help": "true", "gr-stats": "{}" }));

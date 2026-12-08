@@ -1,10 +1,10 @@
 /*
- * Plateau moved to https://geogames-tau.vercel.app/plateau/ (the geogames repo).
+ * Plateau moved to https://geogam.ing/plateau/ (the geogames repo).
  * This page is all that's left at mbartonftp.github.io/plateau/: it sends players to the same game at the new
  * address. Browsers keep saved data per site, so it packs Plateau's saved progress (keys starting "plateau:v1:") into
  * the link as #carry=<base64url JSON>, and the new site copies it in (games/plateau/src/carry-over.ts there).
  */
-export const NEW_BASE = "https://geogames-tau.vercel.app/plateau/";
+export const NEW_BASE = "https://geogam.ing/plateau/";
 export const KEY_PREFIX = "plateau:v1:";
 export type Saved = Record<string, string>;
 
