@@ -1,7 +1,7 @@
 # Plateau has moved
 
 Plateau now lives in the **geogames** monorepo (mbartonftp/geogames, private), alongside Georilla, and is served at
-**https://geogames-tau.vercel.app/plateau/**.
+**https://geogam.ing/plateau/**.
 
 All of Plateau's code, curated plate list, images and history moved there under `games/plateau/`. This repo keeps its
 history, but `main` now only builds a forwarding page for the old address, https://mbartonftp.github.io/plateau/:
